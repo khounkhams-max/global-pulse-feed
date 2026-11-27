@@ -1,0 +1,522 @@
+{
+ "id": "2026-11-18",
+ "date": "18 Nov 2026",
+ "headline": "Humanitarian needs remain high as funding contracts",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 17,
+ "file": "ed-2026-11-18.json",
+ "brief": [
+  "Humanitarian needs remain high across several crises in mid-November. In Gaza, OCHA reports acute needs and heavy flooding affecting about 226,000 people, and 53 states have called for unimpeded humanitarian access. In Sudan, hostilities continue in Kordofan and Blue Nile and the 2026 response plan is 41% funded. In Ukraine, a strike on a humanitarian assistance point was reported on 2 November ahead of diplomatic talks, and in Haiti continued insecurity is displacing people around the capital. The wider situation in the Middle East continues to affect civilians and shipping routes.",
+  "Natural hazards add to the load. 2026 has brought major earthquakes in Venezuela, Colombia, Indonesia, the Philippines and Japan, and the Nepal glacier collapse, with reported figures that still differ by source. For public-finance and IPSAS practitioners, the key context is a contracting funding base (UN appeal funding fell 35% in 2025), the new IPSASB climate-related disclosure standard (SRS 1, effective 2028), and the gaps in basin-level risk assessment highlighted after Nepal."
+ ],
+ "bluf": [
+  "Humanitarian needs remain high across several crises in mid-November. In Gaza, OCHA reports acute needs and flooding affecting about 226,000 people, and 53 states have called for unimpeded humanitarian access. In Sudan, hostilities continue in Kordofan and Blue Nile and the 2026 response plan is 41% funded. In Ukraine, a strike on a humanitarian assistance point was reported on 2 November ahead of diplomatic talks, and in Haiti continued insecurity is displacing people around the capital.",
+  "The wider situation in the Middle East continues to affect civilians and shipping routes; assessments of the prospects for dialogue differ, so the outlook remains uncertain.",
+  "Natural hazards add to the load. 2026 has brought major earthquakes in Venezuela, Colombia, Indonesia, the Philippines and Japan, and the Nepal glacier collapse. Reported death tolls still differ by source.",
+  "The funding base is contracting: UN-coordinated appeal funding fell 35% in 2025. For public-finance practitioners, the IPSASB’s climate-related disclosure standard (SRS 1) takes effect for periods beginning on or after 1 January 2028."
+ ],
+ "consider": [
+  "Use ranges rather than single figures where sources differ, and cite the source and date for every number.",
+  "Treat the funding shortfall as a planning constraint: with appeal funding sharply lower, prioritisation and sequencing decisions carry greater weight.",
+  "Begin readiness work for IPSASB SRS 1 well ahead of 2028, including data, governance and assurance arrangements.",
+  "Favour hazard risk assessment at basin or system level; the Nepal case illustrates the limits of project-by-project assessment.",
+  "Adapt oversight and monitoring arrangements to settings with constrained access, so that accountability is maintained."
+ ],
+ "watch": [
+  "Sudan: progress against the 2026 response plan funding level (41%) and humanitarian access in Kordofan and Blue Nile.",
+  "Gaza: humanitarian access and the winter weather response.",
+  "Ukraine: the outcome of diplomatic contacts and the protection of humanitarian sites.",
+  "Haiti: displacement trends around the capital.",
+  "Middle East: developments affecting civilians and shipping routes.",
+  "Hazards: reconciliation of reported death tolls for the 2026 earthquakes and the Nepal glacier collapse.",
+  "Public finance: IPSASB SRS 1 implementation guidance and the 2026 Handbook."
+ ],
+ "items": [
+  {
+   "label": "Gaza",
+   "tag": "HUMANITARIAN SITUATION · WINTER WEATHER",
+   "body": "OCHA reports that humanitarian needs remain acute following the October 2025 ceasefire, with continued reports of casualties. Heavy rain from 6 November affected an estimated 226,000 people and damaged more than 40,000 shelters. About 42% of essential medicines were reported at zero stock in October.",
+   "src": "OCHA oPt, 13 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
+   "layer": "conflict",
+   "lon": 34.5,
+   "lat": 31.4,
+   "r": 9,
+   "c": "Palestine",
+   "sdg": [
+    2,
+    3,
+    6,
+    16
+   ]
+  },
+  {
+   "label": "Sudan",
+   "tag": "HUMANITARIAN SITUATION · FOOD SECURITY",
+   "body": "Hostilities continue, with intensified fighting reported in North Kordofan and Blue Nile. More than 12.4 million people are displaced and 24.6 million face acute food insecurity. The 2026 humanitarian response plan ($2.9 billion) is 41% funded.",
+   "src": "DW via AllAfrica, 14 Oct 2026",
+   "url": "https://allafrica.com/stories/202610150223.html",
+   "layer": "conflict",
+   "lon": 32.5,
+   "lat": 15.5,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    3,
+    16
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "HUMANITARIAN SITUATION · DIPLOMACY",
+   "body": "A strike on a school shelter and humanitarian assistance point in Zaporizhzhia region on 2 November was reported to have caused at least 31 deaths, according to Ukrainian officials. Diplomatic talks were scheduled in Abu Dhabi for 10–11 November.",
+   "src": "Al Jazeera, 2 Nov 2026",
+   "url": "https://aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy",
+   "layer": "conflict",
+   "lon": 35.5,
+   "lat": 48,
+   "r": 8,
+   "c": "Ukraine",
+   "sdg": [
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Middle East region",
+   "tag": "REGIONAL SITUATION",
+   "body": "Regional hostilities in the Middle East continue to affect civilians and shipping routes. Public statements in early November reflected differing assessments of the prospects for dialogue, so the outlook remains uncertain. Disruption to key supply routes has been reported.",
+   "src": "Al Jazeera live blog, 9 Nov 2026",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender",
+   "layer": "conflict",
+   "lon": 47,
+   "lat": 30,
+   "r": 8,
+   "c": "",
+   "sdg": [
+    16
+   ]
+  },
+  {
+   "label": "Lebanon",
+   "tag": "DISPLACEMENT",
+   "body": "The UN reported nearly 700,000 people displaced in Lebanon as of March 2026. The figure dates from March; please consult OCHA for current data.",
+   "src": "UN Geneva, Mar 2026",
+   "url": "https://www.ungeneva.org/en/news-media/news/2026/03/116575/nearly-700000-displaced-lebanon-middle-east-crisis-escalates",
+   "layer": "hotspot",
+   "lon": 35.8,
+   "lat": 33.9,
+   "r": 6,
+   "c": "Lebanon",
+   "sdg": [
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "HUMANITARIAN SITUATION · SECURITY",
+   "body": "UN reporting (14 November) indicates continued insecurity in Croix-des-Bouquets, with about 2,000 people newly displaced since mid-October and around 1.5 million displaced nationwide. OHCHR recorded 4,200 deaths between January and September 2026.",
+   "src": "UN briefing via Jamaica Observer, 14 Nov 2026",
+   "url": "https://www.jamaicaobserver.com/2026/11/14/un-warns-intensified-clashes-putting-people-increased-risk-haiti/",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.9,
+   "r": 7,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    16
+   ]
+  },
+  {
+   "label": "Myanmar",
+   "tag": "HUMANITARIAN SITUATION · FUNDING",
+   "body": "OHCHR documented at least 702 civilian deaths between August 2025 and January 2026, including 476 attributed to air strikes. Reductions in aid funding are constraining the work of local humanitarian organisations.",
+   "src": "UN Geneva, Jun 2026",
+   "url": "https://www.ungeneva.org/en/news-media/news/2026/06/119901/myanmar-aid-decline-compounds-suffering-amid-ongoing-military",
+   "layer": "conflict",
+   "lon": 96.5,
+   "lat": 20,
+   "r": 7,
+   "c": "Myanmar",
+   "sdg": [
+    2,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo",
+   "tag": "HUMANITARIAN SITUATION",
+   "body": "The UN human rights chief (9 July) reported continued fighting in South Kivu between the armed forces and the M23 armed group despite peace agreements, with risks to civilians in populated areas. More than 8 million people have been displaced over the years.",
+   "src": "UN News via AllAfrica, Jul 2026",
+   "url": "https://allafrica.com/stories/202607100003.html",
+   "layer": "hotspot",
+   "lon": 28.5,
+   "lat": -2,
+   "r": 8,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Aid funding gap",
+   "tag": "HUMANITARIAN FINANCE",
+   "body": "Funding to UN-coordinated appeals fell 35% in 2025 to $16.6 billion. Some 35% of the 2025 requirement was met, the largest shortfall recorded by ALNAP.",
+   "src": "ALNAP SOHS 2026",
+   "url": "https://alnap.org/help-library/resources/sohs-2026/chapter-1-prioritisation-under-pressure/1-1-the-reality-of-funding-gaps/",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 6,
+   "c": "Switzerland",
+   "sdg": [
+    1,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB (NY)",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB issued SRS 1 Climate-related Disclosures on 29 Jan 2026 (aligned with IFRS S2), effective for periods starting on or after 1 Jan 2028; earlier adoption allowed.",
+   "src": "IPSASB",
+   "url": "https://www.ipsasb.org/news-events/2026-01/ipsasb-issues-first-ever-public-sector-standard-climate-related-disclosures",
+   "layer": "fraud",
+   "lon": -74,
+   "lat": 40.7,
+   "r": 5,
+   "c": "United States of America",
+   "sdg": [
+    13,
+    16,
+    17
+   ]
+  },
+  {
+   "label": "Venezuela quake",
+   "tag": "EARTHQUAKE M7.5",
+   "body": "Twin earthquakes struck near Caracas and La Guaira on 24 June. About 6,500 deaths were reported per USGS (as of 24 August). UNDRR’s preliminary estimate of direct damage is about $37 billion. A humanitarian appeal was 35% funded in July.",
+   "src": "Armsma review; IPS, Jul 2026",
+   "url": "https://www.ipsnews.net/2026/07/venezuelas-humanitarian-crisis-deepens-after-worst-earthquake-in-decades/",
+   "layer": "disaster",
+   "lon": -66.9,
+   "lat": 10.6,
+   "r": 9,
+   "c": "Venezuela",
+   "sdg": [
+    1,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Colombia quake",
+   "tag": "EARTHQUAKE M7.4",
+   "body": "Earthquake on 10 August; 331 deaths reported per USGS as of 26 August.",
+   "src": "Armsma 2026 review",
+   "url": "https://armsma.org/en/news/natural-disasters-2026",
+   "layer": "disaster",
+   "lon": -74,
+   "lat": 5.5,
+   "r": 6,
+   "c": "Colombia",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Mindanao quake",
+   "tag": "EARTHQUAKE M7.8",
+   "body": "Earthquake on 7–8 June; 78 deaths and more than 30 people missing as of 19 June, per the national disaster council.",
+   "src": "Armsma 2026 review",
+   "url": "https://armsma.org/en/news/natural-disasters-2026",
+   "layer": "disaster",
+   "lon": 121.7,
+   "lat": 7.5,
+   "r": 6,
+   "c": "Philippines",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Flores quake",
+   "tag": "EARTHQUAKE M7.8",
+   "body": "Earthquake on 14–15 August in Flores, Indonesia; at least 136 deaths reported per USGS.",
+   "src": "Armsma 2026 review",
+   "url": "https://armsma.org/en/news/natural-disasters-2026",
+   "layer": "disaster",
+   "lon": 121.5,
+   "lat": -8.6,
+   "r": 6,
+   "c": "Indonesia",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Kumamoto quake",
+   "tag": "EARTHQUAKE M6.8",
+   "body": "Earthquake on 28 July; 39 deaths as of 8 August, per the prefectural headquarters.",
+   "src": "Armsma 2026 review",
+   "url": "https://armsma.org/en/news/natural-disasters-2026",
+   "layer": "disaster",
+   "lon": 130.7,
+   "lat": 32.8,
+   "r": 5,
+   "c": "Japan",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Nepal glacier collapse",
+   "tag": "CLIMATE-LINKED",
+   "body": "A Langtang ice-rock collapse and flood in late August; more than 1,300 deaths reported (counts vary by source), thousands missing and about 7,500 homes destroyed. Rebuilding is estimated at $4.71 billion. A Columbia Climate School analysis discusses links to a warming climate.",
+   "src": "Columbia Climate School, 17 Nov 2026",
+   "url": "https://news.climate.columbia.edu/2026/11/17/nepals-deadliest-glacier-collapse-exposes-larger-risks",
+   "layer": "climate",
+   "lon": 85.3,
+   "lat": 28.2,
+   "r": 8,
+   "c": "Nepal",
+   "sdg": [
+    6,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Sudan heat & drought",
+   "tag": "CLIMATE SHOCK",
+   "body": "OCHA notes that extreme heat and flooding are compounding humanitarian needs. Drought affects an estimated half of the country, and fertiliser supply declined sharply in 2026.",
+   "src": "DW via AllAfrica, 14 Oct 2026",
+   "url": "https://allafrica.com/stories/202610150223.html",
+   "layer": "climate",
+   "lon": 28,
+   "lat": 13,
+   "r": 6,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    6,
+    13
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "OCHA oPt",
+    "d": "13 Nov 2026",
+    "t": "Gaza: OCHA reports continued casualties in the week to 9 November. Heavy rain damaged more than 40,000 shelters, and the suspension of one crossing reduced offloaded aid trucks by about 42%.",
+    "tag": "conflict",
+    "tl": "Gaza",
+    "u": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026"
+   },
+   {
+    "o": "Al Jazeera",
+    "d": "2 Nov 2026",
+    "t": "A strike on a school shelter and humanitarian assistance point in Zaporizhzhia region was reported to have caused at least 31 deaths, per Ukrainian officials; diplomatic talks were planned for 10–11 November.",
+    "tag": "conflict",
+    "tl": "Ukraine",
+    "u": "https://aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy"
+   },
+   {
+    "o": "DW / AllAfrica",
+    "d": "14 Oct 2026",
+    "t": "Sudan: more than 12.4 million displaced and 24.6 million in acute food insecurity; response plan 41% funded; drones reported as the leading cause of civilian casualties.",
+    "tag": "conflict",
+    "tl": "Sudan",
+    "u": "https://allafrica.com/stories/202610150223.html"
+   },
+   {
+    "o": "UN via Jamaica Observer",
+    "d": "14 Nov 2026",
+    "t": "Haiti: continued insecurity in Croix-des-Bouquets; around 1.5 million displaced nationwide; 4,200 deaths recorded January–September 2026 (OHCHR).",
+    "tag": "conflict",
+    "tl": "Haiti",
+    "u": "https://www.jamaicaobserver.com/2026/11/14/un-warns-intensified-clashes-putting-people-increased-risk-haiti/"
+   },
+   {
+    "o": "The National",
+    "d": "13 Nov 2026",
+    "t": "A joint statement by 53 states calls for unimpeded humanitarian access to Gaza ahead of winter; UN agencies estimate that about 1.7 million of 2.2 million people are living in tents or damaged buildings.",
+    "tag": "finance",
+    "tl": "Access",
+    "u": "https://www.thenationalnews.com/news/mena/2026/11/13/a-group-of-53-countries-urge-israel-to-open-gaza-to-unrestricted-aid/"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "Al Jazeera",
+    "date": "9 Nov 2026",
+    "text": "Middle East: public statements in early November reflected differing assessments of the prospects for dialogue; humanitarian and trade consequences continue to be monitored.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/9/iran-war-live-trump-says-war-effectively-over-iran-demands-surrender"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "date": "2 Nov 2026",
+    "text": "Ukraine: diplomatic talks were planned in Abu Dhabi for 10–11 November, with a stated aim of progress before winter.",
+    "url": "https://aljazeera.com/news/2026/11/2/russian-bombing-of-ukrainian-aid-centre-kills-24-people-zelenskyy"
+   },
+   {
+    "outlet": "DW / AllAfrica",
+    "date": "14 Oct 2026",
+    "text": "Sudan: the UN Security Council extended the arms embargo on Darfur to 11 December; disruption to key shipping routes is raising import costs in the region.",
+    "url": "https://allafrica.com/stories/202610150223.html"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "IPSASB",
+    "date": "29 Jan 2026",
+    "text": "SRS 1 Climate-related Disclosures issued; effective for periods beginning on or after 1 Jan 2028.",
+    "url": "https://www.ipsasb.org/news-events/2026-01/ipsasb-issues-first-ever-public-sector-standard-climate-related-disclosures"
+   },
+   {
+    "outlet": "IPSASB",
+    "date": "2026",
+    "text": "2026 Handbook of IPSASB pronouncements — consolidated current standards.",
+    "url": "https://www.ipsasb.org/publications/2026-handbook-international-public-sector-accounting-standards-board-pronouncements"
+   },
+   {
+    "outlet": "ALNAP",
+    "date": "2026",
+    "text": "Funding to UN-coordinated appeals fell 35% in 2025 to $16.6B; only 35% of the 2025 target was met.",
+    "url": "https://alnap.org/help-library/resources/sohs-2026/chapter-1-prioritisation-under-pressure/1-1-the-reality-of-funding-gaps/"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🌍",
+    "n": "Venezuela earthquake M7.5",
+    "d": "24 Jun",
+    "b": "EARTHQUAKE",
+    "t": "~6,500 deaths per USGS (as of 24 Aug); preliminary direct damage ~$37B (UNDRR).",
+    "s": "Armsma / IPS",
+    "u": "https://www.ipsnews.net/2026/07/venezuelas-humanitarian-crisis-deepens-after-worst-earthquake-in-decades/"
+   },
+   {
+    "i": "🏔",
+    "n": "Nepal glacier collapse",
+    "d": "26 Aug",
+    "b": "CLIMATE-LINKED",
+    "t": ">1,300 reported dead, thousands missing; ~$4.71B rebuilding. Counts differ between sources.",
+    "s": "Columbia Climate School",
+    "u": "https://news.climate.columbia.edu/2026/11/17/nepals-deadliest-glacier-collapse-exposes-larger-risks"
+   },
+   {
+    "i": "🌍",
+    "n": "Colombia earthquake M7.4",
+    "d": "10 Aug",
+    "b": "EARTHQUAKE",
+    "t": "331 deaths per USGS as of 26 Aug.",
+    "s": "Armsma 2026 review",
+    "u": "https://armsma.org/en/news/natural-disasters-2026"
+   },
+   {
+    "i": "🌍",
+    "n": "Flores, Indonesia M7.8",
+    "d": "14–15 Aug",
+    "b": "EARTHQUAKE",
+    "t": "At least 136 deaths reported per USGS.",
+    "s": "Armsma 2026 review",
+    "u": "https://armsma.org/en/news/natural-disasters-2026"
+   },
+   {
+    "i": "🌍",
+    "n": "Mindanao, Philippines M7.8",
+    "d": "7–8 Jun",
+    "b": "EARTHQUAKE",
+    "t": "78 deaths and 30+ missing as of 19 Jun.",
+    "s": "Armsma 2026 review",
+    "u": "https://armsma.org/en/news/natural-disasters-2026"
+   },
+   {
+    "i": "🌧",
+    "n": "Gaza winter floods",
+    "d": "from 6 Nov",
+    "b": "FLOODS",
+    "t": "~226,000 people affected; 40,000+ shelters damaged (unconfirmed).",
+    "s": "OCHA oPt",
+    "u": "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026"
+   }
+  ],
+  "stats": [
+   {
+    "b": "~6,500",
+    "small": "VENEZUELA QUAKE DEATHS (USGS, 24 AUG)",
+    "span": "Deadliest 2026 disaster in the review",
+    "s": "Armsma",
+    "u": "https://armsma.org/en/news/natural-disasters-2026"
+   },
+   {
+    "b": "~$37B",
+    "small": "VENEZUELA DIRECT DAMAGE (PRELIM.)",
+    "span": "UNDRR preliminary estimate",
+    "s": "IPS",
+    "u": "https://www.ipsnews.net/2026/07/venezuelas-humanitarian-crisis-deepens-after-worst-earthquake-in-decades/"
+   },
+   {
+    "b": "$4.71B",
+    "small": "NEPAL REBUILDING ESTIMATE",
+    "span": "Death tolls differ by source (1,341 vs 1,500+)",
+    "s": "Columbia",
+    "u": "https://news.climate.columbia.edu/2026/11/17/nepals-deadliest-glacier-collapse-exposes-larger-risks"
+   }
+  ],
+  "policy": [
+   {
+    "o": "IPSASB",
+    "d": "Jan 2026",
+    "t": "SRS 1 brings climate-related disclosure to public-sector reporting, aligned with IFRS S2; effective 2028.",
+    "u": "https://www.ipsasb.org/news-events/2026-01/ipsasb-issues-first-ever-public-sector-standard-climate-related-disclosures"
+   },
+   {
+    "o": "IPSASB",
+    "d": "2026",
+    "t": "2026 Handbook consolidates current IPSAS pronouncements for adopters and trainers.",
+    "u": "https://www.ipsasb.org/publications/2026-handbook-international-public-sector-accounting-standards-board-pronouncements"
+   },
+   {
+    "o": "ALNAP",
+    "d": "2026",
+    "t": "Humanitarian funding per person fell from $143 (2022) to $90 (2025) while unmet requirements per person rose.",
+    "u": "https://alnap.org/help-library/resources/sohs-2026/chapter-1-prioritisation-under-pressure/1-1-the-reality-of-funding-gaps/"
+   },
+   {
+    "o": "IFAC",
+    "d": "Feb 2026",
+    "t": "NPO reporting gap: IPSAS for governments and IFRS for business leave humanitarian NGOs without a directly applicable standard.",
+    "u": "https://www.ifac.org/knowledge-gateway/discussion/making-international-financial-reporting-work-npos"
+   },
+   {
+    "o": "The National",
+    "d": "13 Nov 2026",
+    "t": "A joint call by 53 states urges humanitarian access, consistent with UN Security Council Resolution 2803, and the protection of health workers.",
+    "u": "https://www.thenationalnews.com/news/mena/2026/11/13/a-group-of-53-countries-urge-israel-to-open-gaza-to-unrestricted-aid/"
+   },
+   {
+    "o": "Columbia Climate School",
+    "d": "17 Nov 2026",
+    "t": "Nepal: projects assessed one by one, with no basin-wide cumulative risk assessment — a lesson for infrastructure governance.",
+    "u": "https://news.climate.columbia.edu/2026/11/17/nepals-deadliest-glacier-collapse-exposes-larger-risks"
+   }
+  ]
+ }
+}
