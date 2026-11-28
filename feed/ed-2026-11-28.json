@@ -1,0 +1,540 @@
+{
+ "id": "2026-11-28",
+ "date": "28 Nov 2026",
+ "headline": "Hunger warnings and health emergencies as 2027 appeals open",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 19,
+ "file": "ed-2026-11-28.json",
+ "brief": [
+  "Food insecurity, displacement and disease outbreaks define the humanitarian picture in late November. FAO and WFP identify 16 hunger hotspots for December 2026 to May 2027, with Sudan, South Sudan, Somalia, northern Nigeria and Yemen of highest concern (per UN News, 27 Nov). WHO reports 11,613 confirmed Ebola cases in the Democratic Republic of the Congo as of 17 November, while security has deteriorated in parts of Ituri. In Gaza, OCHA reports that about 1.36 million people are living in tents or makeshift shelters; in Ukraine, civilian casualties and winter heating disruption are reported.",
+  "Financing remains a central constraint. WFP estimates requirements of $12.1 billion for 2027 and UNHCR has launched a $7.1 billion appeal for the same year, while several 2026 response plans remain far from fully funded. COP31 closed in Antalya without a cover decision, although several texts were adopted. For public-finance and IPSAS practitioners, IPSASB issued amendments and new guidance in November and set out additions to its work programme."
+ ],
+ "bluf": [
+  "Hunger: FAO and WFP list 16 hotspots for December 2026 to May 2027; famine risk is identified in parts of Sudan and South Sudan (27 Nov).",
+  "Health: WHO reports 11,613 confirmed Ebola cases and 5,678 deaths in the Democratic Republic of the Congo as of 17 November.",
+  "Winter: OCHA reports Gaza's winter shelter response 35% funded; heating disruption is reported in Odesa, Ukraine.",
+  "Finance: new 2027 requirements include $12.1 billion (WFP) and $7.1 billion (UNHCR).",
+  "Public finance: IPSASB announced work programme additions (23 Nov) after issuing statistical-reporting guidance (18 Nov) and amendments (11 Nov)."
+ ],
+ "consider": [
+  "Plan for concurrent food security, health and displacement pressures, particularly where access is constrained.",
+  "State the date and basis of funding figures, as received, pledged and secured amounts are not directly comparable.",
+  "Review exposure to El Niño-related drought and flood risk in preparedness and budget planning.",
+  "Assess the implications of IPSASB's November amendments and guidance for accounting policies and statistical reporting.",
+  "Maintain oversight and monitoring arrangements suited to settings where insecurity limits field access."
+ ],
+ "watch": [
+  "Sudan and South Sudan: food security conditions and humanitarian access in areas identified as at risk of famine.",
+  "Democratic Republic of the Congo: weekly Ebola case trends, contact follow-up and responder access in Ituri.",
+  "Gaza: shelter coverage, disease surveillance and winter response funding.",
+  "Ukraine: heating and electricity disruption and civilian casualty reporting.",
+  "Global Humanitarian Overview for 2027: publication and stated requirements.",
+  "IPSASB Board meeting scheduled for 8–10 December."
+ ],
+ "items": [
+  {
+   "label": "Gaza",
+   "tag": "HUMANITARIAN SITUATION · SHELTER AND HEALTH",
+   "body": "About 1.36 million people (65% of the population) are living in tents or makeshift shelters, and the winter shelter response ($283 million) is 35% funded, per OCHA. The Ministry of Health, as cited by OCHA, reported 29 deaths and 129 injuries from 17 to 23 November; WHO recorded 692 suspected meningitis cases from 1 October to 23 November.",
+   "src": "OCHA oPt, 26 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+   "layer": "conflict",
+   "lon": 34.5,
+   "lat": 31.4,
+   "r": 9,
+   "c": "Palestine",
+   "sdg": [
+    2,
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "West Bank",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "In the occupied Palestinian territory, OCHA reports that 79 Palestinian-owned structures were demolished in the West Bank from 17 to 23 November, displacing 67 people. In the same week 47 Palestinians were reported injured and 55 settler-related incidents were recorded.",
+   "src": "OCHA oPt, 26 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+   "layer": "hotspot",
+   "lon": 35.25,
+   "lat": 31.95,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan",
+   "tag": "DISPLACEMENT · FOOD SECURITY",
+   "body": "IOM reports that more than 383,000 people have been displaced from the Kordofan region over the past year, about 15,000 of them in November. FAO and WFP warn that up to 13 areas in North Darfur and South Kordofan could face famine by January 2027. The 2026 response plan ($2.87 billion) was reported as 50.5% funded on 14 November, citing OCHA financial tracking.",
+   "src": "UN News, 27 Nov 2026; Streamline, 14 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168893",
+   "layer": "conflict",
+   "lon": 30.2,
+   "lat": 13.0,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "South Sudan",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "The FAO–WFP early warning for December 2026 to May 2027 places South Sudan among the hunger hotspots of highest concern and identifies famine as a plausible risk in parts of the country.",
+   "src": "AFP via Malay Mail, 27 Nov 2026",
+   "url": "https://malaymail.com/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018",
+   "layer": "hotspot",
+   "lon": 31.6,
+   "lat": 7.9,
+   "r": 8,
+   "c": "S. Sudan",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "CIVILIAN PROTECTION · WINTER",
+   "body": "The UN human rights monitoring mission reported 372 civilian deaths and 1,981 injuries in October, 95% more than in October 2025. On 24 November, about 80,000 households and businesses in Odesa were reported to be without heating, per authorities cited by UN News.",
+   "src": "UN News, 17 and 24 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168828",
+   "layer": "conflict",
+   "lon": 32.0,
+   "lat": 48.5,
+   "r": 8,
+   "c": "Ukraine",
+   "sdg": [
+    3,
+    7,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo Ebola",
+   "tag": "PUBLIC HEALTH EMERGENCY",
+   "body": "WHO reports 11,613 confirmed cases of Bundibugyo virus disease, including 5,678 deaths, in the Democratic Republic of the Congo as of 17 November. Some 945 new confirmed cases were recorded since the previous update of 6 November. WHO determined on 18 November that the event remains a public health emergency of international concern.",
+   "src": "WHO, 20 Nov 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+   "layer": "hotspot",
+   "lon": 29.2,
+   "lat": 0.5,
+   "r": 9,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Ituri",
+   "tag": "HOSTILITIES · ACCESS",
+   "body": "UN peacekeepers report a significant deterioration in security in parts of Ituri, with thousands of people displaced and access to health services threatened. Heavy fighting was reported on 18 November near the Savo Plain displacement site, which hosts roughly 70,000 people.",
+   "src": "UN News, 26 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168883",
+   "layer": "conflict",
+   "lon": 30.4,
+   "lat": 1.8,
+   "r": 7,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Yemen",
+   "tag": "DISPLACEMENT · IMMUNISATION",
+   "body": "OCHA reports that more than 364,000 people have been displaced since early August. In Taiz, about 350,000 children missed a measles and rubella campaign and more than 30,000 infants are at risk of missing routine immunisation, according to a UN briefing.",
+   "src": "UN News, 24 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168871",
+   "layer": "conflict",
+   "lon": 44.0,
+   "lat": 14.5,
+   "r": 8,
+   "c": "Yemen",
+   "sdg": [
+    2,
+    3,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "DISPLACEMENT · FOOD SECURITY",
+   "body": "An estimated 1.5 million people are displaced by violence nationwide, per UN figures. About 2,000 people were newly displaced in Croix-des-Bouquets between mid-October and 13 November, according to IOM.",
+   "src": "UN briefing via Caribbean National Weekly, 15 Nov 2026",
+   "url": "https://www.caribbeannationalweekly.com/posts/un-warns-of-worsening-violence-in-haiti-as-2000-displaced-in-port-au-prince",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.9,
+   "r": 7,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    2,
+    16
+   ]
+  },
+  {
+   "label": "Lebanon",
+   "tag": "DISPLACEMENT AND RETURNS",
+   "body": "OCHA reported that more than 300,000 people displaced since early March remained internally displaced, while close to 970,000 had returned to the south. A UNHCR winter appeal of $50 million covers Lebanon, Afghanistan, Syria and Ukraine.",
+   "src": "UN News, 30 Oct 2026",
+   "url": "https://news.un.org/en/story/2026/10/1168713",
+   "layer": "hotspot",
+   "lon": 35.8,
+   "lat": 33.9,
+   "r": 6,
+   "c": "Lebanon",
+   "sdg": [
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Myanmar",
+   "tag": "POVERTY · MULTIPLE SHOCKS",
+   "body": "A UNDP report estimates that more than 37 million people (68% of the population) are in multidimensional poverty or facing overlapping crises. The 2026 response plan was 52.4% funded as of 11 November, per an OCHA regional overview.",
+   "src": "UN News, 8 Oct 2026; Amu TV, 11 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/10/1168550",
+   "layer": "hotspot",
+   "lon": 96.5,
+   "lat": 20.0,
+   "r": 7,
+   "c": "Myanmar",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Afghanistan",
+   "tag": "HUMANITARIAN FINANCE",
+   "body": "The Afghanistan Humanitarian Fund allocated about $32 million to 45 new projects, per OCHA as reported on 26 November. Reported coverage of the $1.71 billion appeal differs: 32.7% received as of 11 November (Amu TV, citing OCHA) and about 21% secured as of 25 November (GSM Global), possibly on a different basis. Some 21.9 million people need assistance.",
+   "src": "GSM Global, 26 Nov 2026; Amu TV, 11 Nov 2026",
+   "url": "https://gsmglobalnews.com/article/d20261126-sub6826-afghfund1.html",
+   "layer": "aid",
+   "lon": 66.0,
+   "lat": 34.0,
+   "r": 7,
+   "c": "Afghanistan",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "Mozambique",
+   "tag": "DISPLACEMENT",
+   "body": "IOM reports that more than 7,000 people were displaced in Cabo Delgado between 21 September and 27 October. The province hosts over 205,000 displaced people across 84 sites, with food the most frequently reported need.",
+   "src": "UN News, 3 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168729",
+   "layer": "hotspot",
+   "lon": 39.8,
+   "lat": -12.3,
+   "r": 5,
+   "c": "Mozambique",
+   "sdg": [
+    2,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "WFP 2027 outlook",
+   "tag": "HUMANITARIAN FINANCE · HUNGER",
+   "body": "WFP estimates that it needs $12.1 billion to assist 91 million people in 2027. It reports at least 266 million people facing acute hunger worldwide, about 39 million of them at emergency levels or worse.",
+   "src": "UN News, 20 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168846",
+   "layer": "aid",
+   "lon": 12.45,
+   "lat": 41.85,
+   "r": 7,
+   "c": "Italy",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "UNHCR 2027 appeal",
+   "tag": "HUMANITARIAN FINANCE · REFUGEES",
+   "body": "UNHCR has launched a $7.1 billion Global Appeal for 2027 and reports that funding reductions are leaving refugee women and girls at greater risk of gender-based violence.",
+   "src": "UN Geneva press briefing, 27 Nov 2026",
+   "url": "https://www.unognewsroom.org/story/en/3336/un-geneva-press-briefing-27-november-2026",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 6,
+   "c": "Switzerland",
+   "sdg": [
+    5,
+    10,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB work programme",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB added projects following its Work Program Consultation, including a post-implementation review of IPSAS 35 and, after related IASB updates, revisions on intangible assets and provisions. On 18 November it also issued non-authoritative guidance linking IPSAS data with the Government Finance Statistics Manual 2014.",
+   "src": "IPSASB, 23 Nov 2026",
+   "url": "https://www.ipsasb.org/news-events/2026-11/ipsasb-responds-public-sector-priorities-new-projects-and-focused-implementation-support",
+   "layer": "fraud",
+   "lon": -74.0,
+   "lat": 40.7,
+   "r": 5,
+   "c": "United States of America",
+   "sdg": [
+    16,
+    17
+   ]
+  },
+  {
+   "label": "COP31 Antalya",
+   "tag": "CLIMATE FINANCE",
+   "body": "The climate conference closed on 22 November without adopting a proposed cover decision. Texts were adopted on items including adaptation, climate finance and just transition; the final draft cover decision, which was not adopted, carried no clear adaptation finance figure.",
+   "src": "Carbon Brief, 23 Nov 2026 (updated 26 Nov)",
+   "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+   "layer": "climate",
+   "lon": 30.7,
+   "lat": 36.9,
+   "r": 7,
+   "c": "Turkey",
+   "sdg": [
+    13,
+    17
+   ]
+  },
+  {
+   "label": "Central America Dry Corridor",
+   "tag": "DROUGHT · FOOD SECURITY",
+   "body": "In Guatemala, 3.2 million people are expected to face high levels of acute food insecurity after the driest harvest season in four decades, per FAO and WFP. The agencies also flag El Niño risks for the wider Dry Corridor.",
+   "src": "UN News, 27 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168893",
+   "layer": "climate",
+   "lon": -90.4,
+   "lat": 14.8,
+   "r": 6,
+   "c": "Guatemala",
+   "sdg": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "label": "Peru earthquake",
+   "tag": "EARTHQUAKE M6.7",
+   "body": "A magnitude 6.7 earthquake struck central Peru on 20 November north of Junín, at a depth of 108 km per USGS. No deaths or damage were reported by the national geophysical institute and a local mayor in early accounts.",
+   "src": "AP via ABC News, 20 Nov 2026",
+   "url": "https://abcnews.com/International/wireStory/magnitude-67-earthquake-shakes-perus-andes-damage-casualties-138334341",
+   "layer": "disaster",
+   "lon": -76.0,
+   "lat": -10.85,
+   "r": 4,
+   "c": "Peru",
+   "sdg": [
+    11,
+    13
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "UN News",
+    "d": "27 Nov 2026",
+    "t": "FAO–WFP outlook lists 16 hunger hotspots; IOM reports more than 383,000 people displaced from Kordofan over the past year.",
+    "tag": "conflict",
+    "tl": "Sudan",
+    "u": "https://news.un.org/en/story/2026/11/1168893"
+   },
+   {
+    "o": "OCHA oPt",
+    "d": "26 Nov 2026",
+    "t": "Gaza: about 1.36 million people in tents or makeshift shelters; the 2026 Flash Appeal for the occupied Palestinian territory was 35.5% funded as of 20 November.",
+    "tag": "conflict",
+    "tl": "Gaza",
+    "u": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026"
+   },
+   {
+    "o": "UN News",
+    "d": "26 Nov 2026",
+    "t": "Ituri: security has deteriorated in several areas, with displacement and threats to health access reported by UN peacekeepers.",
+    "tag": "conflict",
+    "tl": "DR Congo",
+    "u": "https://news.un.org/en/story/2026/11/1168883"
+   },
+   {
+    "o": "UN News",
+    "d": "24 Nov 2026",
+    "t": "Yemen: more than 364,000 people displaced since early August, per OCHA; immunisation disrupted in Taiz.",
+    "tag": "conflict",
+    "tl": "Yemen",
+    "u": "https://news.un.org/en/story/2026/11/1168871"
+   },
+   {
+    "o": "Euronews",
+    "d": "27 Nov 2026",
+    "t": "Ukraine: overnight strikes on 26–27 November affected energy, rail and housing, with deaths and power cuts reported by Ukrainian officials.",
+    "tag": "conflict",
+    "tl": "Ukraine",
+    "u": "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "Carbon Brief",
+    "date": "23 Nov 2026",
+    "text": "COP31 concluded on 22 November without a cover decision; texts on adaptation, finance and just transition were adopted.",
+    "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"
+   },
+   {
+    "outlet": "AFP via Malay Mail",
+    "date": "27 Nov 2026",
+    "text": "FAO–WFP: assistance in the five highest-concern hunger hotspots fell from $5.1 billion in 2022 to $2 billion in 2025.",
+    "url": "https://malaymail.com/news/world/2026/11/27/un-warns-of-worsening-hunger-in-16-hotspots-as-conflicts-and-el-nino-take-their-toll/245018"
+   },
+   {
+    "outlet": "UN Geneva",
+    "date": "27 Nov 2026",
+    "text": "Geneva briefing covered the UNHCR 2027 appeal and the FAO–WFP hunger hotspots outlook.",
+    "url": "https://www.unognewsroom.org/story/en/3336/un-geneva-press-briefing-27-november-2026"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "IPSASB",
+    "date": "23 Nov 2026",
+    "text": "Work programme additions include a post-implementation review of IPSAS 35 and greater implementation support.",
+    "url": "https://www.ipsasb.org/news-events/2026-11/ipsasb-responds-public-sector-priorities-new-projects-and-focused-implementation-support"
+   },
+   {
+    "outlet": "IPSASB",
+    "date": "18 Nov 2026",
+    "text": "Amendments to IPSAS 22 add non-authoritative guidance on links with the Government Finance Statistics Manual 2014.",
+    "url": "https://www.ipsasb.org/news-events/2026-11/ipsasb-issues-new-guidance-help-governments-make-better-use-financial-data"
+   },
+   {
+    "outlet": "IPSASB",
+    "date": "11 Nov 2026",
+    "text": "Improvements to IPSAS Volume 10 and narrow-scope amendments to IPSAS 40 issued.",
+    "url": "https://www.ipsasb.org/news-events/2026-11/ipsasb-issues-improvements-and-narrow-scope-amendments-ipsas-standards"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🦠",
+    "n": "Ebola, DR Congo",
+    "d": "17 Nov",
+    "b": "OUTBREAK",
+    "t": "11,613 confirmed cases and 5,678 deaths reported by WHO.",
+    "s": "WHO",
+    "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+   },
+   {
+    "i": "🌵",
+    "n": "Guatemala drought",
+    "d": "27 Nov",
+    "b": "DROUGHT",
+    "t": "3.2 million people expected to face high acute food insecurity (FAO–WFP).",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/11/1168893"
+   },
+   {
+    "i": "🌍",
+    "n": "Central Peru M6.7",
+    "d": "20 Nov",
+    "b": "EARTHQUAKE",
+    "t": "Depth 108 km (USGS); no deaths or damage reported in AP's early account.",
+    "s": "AP via ABC News",
+    "u": "https://abcnews.com/International/wireStory/magnitude-67-earthquake-shakes-perus-andes-damage-casualties-138334341"
+   }
+  ],
+  "stats": [
+   {
+    "b": "16",
+    "small": "HUNGER HOTSPOTS (DEC 2026–MAY 2027)",
+    "span": "FAO–WFP early warning",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/11/1168893"
+   },
+   {
+    "b": "$12.1B",
+    "small": "WFP REQUIREMENT FOR 2027",
+    "span": "To assist 91 million people",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/11/1168846"
+   },
+   {
+    "b": "11,613",
+    "small": "CONFIRMED EBOLA CASES, DRC",
+    "span": "As of 17 November",
+    "s": "WHO",
+    "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+   }
+  ],
+  "policy": [
+   {
+    "o": "IPSASB",
+    "d": "23 Nov 2026",
+    "t": "A General Sustainability-related Disclosures project is to start after the current climate public policy outcomes project is complete.",
+    "u": "https://www.ipsasb.org/news-events/2026-11/ipsasb-responds-public-sector-priorities-new-projects-and-focused-implementation-support"
+   },
+   {
+    "o": "IPSASB",
+    "d": "18 Nov 2026",
+    "t": "Guidance identifies where IPSAS-based data can support government finance statistics and where adjustments may be needed.",
+    "u": "https://www.ipsasb.org/news-events/2026-11/ipsasb-issues-new-guidance-help-governments-make-better-use-financial-data"
+   },
+   {
+    "o": "IPSASB",
+    "d": "11 Nov 2026",
+    "t": "Final amendments address financial instruments, foreign exchange, consolidation and public sector combinations.",
+    "u": "https://www.ipsasb.org/news-events/2026-11/ipsasb-issues-improvements-and-narrow-scope-amendments-ipsas-standards"
+   },
+   {
+    "o": "Carbon Brief",
+    "d": "23 Nov 2026",
+    "t": "COP31 adopted texts on the global goal on adaptation and climate finance; Ethiopia is to host COP32.",
+    "u": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"
+   },
+   {
+    "o": "WHO",
+    "d": "20 Nov 2026",
+    "t": "The Ebola outbreak remains a public health emergency of international concern (determination of 18 November).",
+    "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630"
+   },
+   {
+    "o": "UN News",
+    "d": "20 Nov 2026",
+    "t": "WFP Global Outlook sets out 2027 requirements and planned reach.",
+    "u": "https://news.un.org/en/story/2026/11/1168846"
+   }
+  ]
+ }
+}

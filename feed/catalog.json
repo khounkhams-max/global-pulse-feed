@@ -1,6 +1,21 @@
 {
- "updated": "2026-11-27T22:40:00Z",
+ "updated": "2026-11-28T04:48:44Z",
  "editions": [
+  {
+   "id": "2026-11-28",
+   "date": "28 Nov 2026",
+   "headline": "Hunger warnings and health emergencies as 2027 appeals open",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 19,
+   "file": "ed-2026-11-28.json"
+  },
   {
    "id": "2026-11-18",
    "date": "18 Nov 2026",
