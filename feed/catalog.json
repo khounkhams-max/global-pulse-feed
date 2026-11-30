@@ -1,6 +1,21 @@
 {
- "updated": "2026-11-29T04:48:53Z",
+ "updated": "2026-11-30T04:47:17Z",
  "editions": [
+  {
+   "id": "2026-11-30",
+   "date": "30 Nov 2026",
+   "headline": "Ebola deaths pass 6,000; Aleutian M7.5 quake; UNHCR pledging conference due",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-11-30.json"
+  },
   {
    "id": "2026-11-29",
    "date": "29 Nov 2026",
