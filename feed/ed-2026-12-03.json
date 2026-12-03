@@ -1,0 +1,619 @@
+{
+ "id": "2026-12-03",
+ "date": "3 Dec 2026",
+ "headline": "Famine warnings in Horn of Africa; Yemen displacement grows; UNHCR pledges $1.59bn",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 22,
+ "file": "ed-2026-12-03.json",
+ "brief": [
+  "Displacement, food insecurity, disease and winter conditions shape the humanitarian picture on 3 December. UN News reports famine warning signs in Somalia, South Sudan and Sudan, and more than 380,000 people displaced in Yemen since August, per OCHA. Deaths, injuries and power cuts were reported after strikes in Ukraine on 2 December. The US CDC lists 12,366 confirmed Ebola cases and 6,082 deaths in the Democratic Republic of the Congo as of 29 November. Flooding has affected parts of Peru, Ecuador and northwestern Mexico.",
+  "Financing remains a central constraint. UNHCR pledges of $1.587 billion cover about 22% of its 2027 requirement of $7.1 billion, and plans for the three Horn of Africa crises face a reported $2.8 billion gap. UNDP reports that human development progress nearly stalled in 2025. For public-finance and IPSAS practitioners, IPSASB has issued new guidance on intangible assets and is scheduled to meet from 8 to 10 December."
+ ],
+ "bluf": [
+  "Food security: famine warning signs reported in Somalia, South Sudan and Sudan, with a $2.8 billion funding gap across the three (UN News, 2 Dec).",
+  "Displacement: more than 380,000 people displaced in Yemen since August (OCHA via UN News, 2 Dec); nearly 1.5 million internally displaced in Haiti (IOM).",
+  "Civilian protection: at least 17 to 24 deaths reported from strikes in Ukraine on 2 December, with power cuts in eight regions.",
+  "Health: 12,366 confirmed Ebola cases and 6,082 deaths in the Democratic Republic of the Congo as of 29 November (US CDC).",
+  "Finance: UNHCR received $1.587 billion in pledges against a $7.1 billion requirement for 2027."
+ ],
+ "consider": [
+  "Plan for concurrent food security, displacement and health pressures, particularly where access is constrained.",
+  "Distinguish pledges, allocations, receipts and requirements when reporting funding positions.",
+  "Factor winter conditions into shelter, health and supply planning for Afghanistan, Gaza and Ukraine.",
+  "Review exposure to El Niño-related flood and drought risk in preparedness and budget planning.",
+  "Review the new IPSASB intangible asset guidance for implications for accounting policies on software and similar assets."
+ ],
+ "watch": [
+  "Horn of Africa: funding response and updated food security analyses.",
+  "Yemen: displacement, access to Taiz and funding.",
+  "Ukraine: civilian impact and energy supply during winter.",
+  "Democratic Republic of the Congo: Ebola trends, vaccine trial and access in Ituri.",
+  "Human Development Report global launch in Bonn on 4 December.",
+  "IPSASB meeting in Manila, 8 to 10 December.",
+  "Loss and Damage Fund Board meeting, 15 to 18 December, where first funding decisions are expected."
+ ],
+ "items": [
+  {
+   "label": "Gaza",
+   "tag": "HUMANITARIAN SITUATION · WINTER SHELTER",
+   "body": "About 1.36 million people (65% of the population) were living in tents or makeshift shelters as of 23 November, and the $283 million minimum winter shelter response was 35% funded, per OCHA (26 Nov).",
+   "src": "OCHA oPt, 26 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+   "layer": "conflict",
+   "lon": 34.4,
+   "lat": 31.45,
+   "r": 9,
+   "c": "Palestine",
+   "sdg": [
+    2,
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Gaza health and drainage",
+   "tag": "PUBLIC HEALTH · FLOOD RISK",
+   "body": "WHO recorded 692 suspected meningitis cases from 1 October to 23 November, as reported by OCHA (26 Nov). The same report notes that the Sheikh Radwan stormwater pumping station was operating below 40% of design capacity.",
+   "src": "OCHA oPt, 26 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+   "layer": "climate",
+   "lon": 34.3,
+   "lat": 31.35,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "West Bank",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "In the occupied Palestinian territory, OCHA reports that 79 Palestinian-owned structures were demolished in the West Bank from 17 to 23 November, displacing 67 people. It recorded 55 settler-related incidents in the same week.",
+   "src": "OCHA oPt, 26 Nov 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+   "layer": "hotspot",
+   "lon": 35.25,
+   "lat": 31.95,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: Blue Nile",
+   "tag": "DISPLACEMENT",
+   "body": "An estimated 257,020 people were displaced in Blue Nile State between 11 January and 25 November 2026, more than double the figure to 15 October, per IOM as reported by Anadolu Agency (29 Nov).",
+   "src": "Anadolu Agency, 29 Nov 2026",
+   "url": "https://www.aa.com.tr/en/middle-east/more-than-257-000-displaced-from-sudan-s-blue-nile-state-un-migration-agency-says/4142201",
+   "layer": "conflict",
+   "lon": 34.1,
+   "lat": 11.4,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: food security",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "More than 19 million people face acute food insecurity, per UN News (2 Dec). FAO and WFP identify a risk of famine in 13 areas of North Darfur and South Kordofan through January 2027 under a reasonable worst-case scenario.",
+   "src": "UN News, 2 Dec 2026; FAO, 27 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168919",
+   "layer": "conflict",
+   "lon": 28.5,
+   "lat": 13.2,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    3,
+    16
+   ]
+  },
+  {
+   "label": "South Sudan",
+   "tag": "FOOD SECURITY · HIGHEST CONCERN",
+   "body": "More than half the population faces crisis-level hunger or worse, with a risk of famine reported in several hard-to-reach areas of Jonglei and Upper Nile states, per UN News (2 Dec).",
+   "src": "UN News, 2 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168919",
+   "layer": "hotspot",
+   "lon": 31.6,
+   "lat": 7.9,
+   "r": 8,
+   "c": "S. Sudan",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Somalia",
+   "tag": "FOOD SECURITY · NUTRITION",
+   "body": "About 1.5 million people face emergency levels of hunger, per UN News (2 Dec). Somalia remains among the hunger hotspots of highest concern identified by FAO and WFP.",
+   "src": "UN News, 2 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168919",
+   "layer": "hotspot",
+   "lon": 45.3,
+   "lat": 3.5,
+   "r": 8,
+   "c": "Somalia",
+   "sdg": [
+    1,
+    2,
+    3,
+    13
+   ]
+  },
+  {
+   "label": "Horn of Africa financing",
+   "tag": "HUMANITARIAN FINANCE",
+   "body": "Humanitarian plans for Somalia, South Sudan and Sudan are less than half funded, leaving a $2.8 billion gap, per UN News (2 Dec). It reports more than $118 million in Central Emergency Response Fund allocations and $640 million from OCHA-managed country funds for the three this year.",
+   "src": "UN News, 2 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168919",
+   "layer": "aid",
+   "lon": 39.0,
+   "lat": 8.5,
+   "r": 7,
+   "c": "Ethiopia",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "Yemen",
+   "tag": "DISPLACEMENT · FOOD SECURITY",
+   "body": "More than 380,000 people have been displaced since August, nearly half of them children, per OCHA as reported by UN News (2 Dec). More than 800,000 people in Taiz governorate are cut off from regular aid, and the year's aid plan is less than a quarter funded.",
+   "src": "UN News, 2 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168917",
+   "layer": "conflict",
+   "lon": 44.0,
+   "lat": 14.5,
+   "r": 9,
+   "c": "Yemen",
+   "sdg": [
+    1,
+    2,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "CIVILIAN PROTECTION · ENERGY",
+   "body": "Strikes on 2 December caused many injuries and, by differing counts, at least 17 to 24 deaths in Ukraine, including in Kyiv and Kharkiv, according to figures from authorities reported by AFP and RFE/RL at different times. Power cuts were reported in eight regions, and deaths from drone strikes were also reported in Russia's Bryansk region.",
+   "src": "Al Jazeera (AFP) and RFE/RL, 2 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack",
+   "layer": "conflict",
+   "lon": 32.0,
+   "lat": 48.5,
+   "r": 9,
+   "c": "Ukraine",
+   "sdg": [
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo Ebola",
+   "tag": "PUBLIC HEALTH EMERGENCY",
+   "body": "As of 29 November, 12,366 confirmed Ebola cases and 6,082 confirmed deaths had been reported in the Democratic Republic of the Congo, per the US CDC. UN News reports that the first trial vaccine doses have been given.",
+   "src": "US CDC, 1 Dec 2026; UN News, 1 Dec 2026",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+   "layer": "hotspot",
+   "lon": 29.2,
+   "lat": 0.5,
+   "r": 9,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "DR Congo: Ituri",
+   "tag": "DISPLACEMENT · ACCESS",
+   "body": "Nearly 50,000 people have been displaced in Ituri Province since 19 November, according to local partners cited by UN News (1 Dec).",
+   "src": "UN News, 1 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168914",
+   "layer": "conflict",
+   "lon": 30.4,
+   "lat": 1.9,
+   "r": 7,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "DISPLACEMENT · RETURNS",
+   "body": "Nearly 1.5 million people are internally displaced, the highest figure recorded by IOM, which also reports more than 283,000 forced returns from neighbouring countries this year (as reported 2 Dec).",
+   "src": "Caribbean National Weekly, 2 Dec 2026",
+   "url": "https://www.caribbeannationalweekly.com/posts/haiti-displacement-reaches-record-15-million-as-humanitarian-crisis-deepens",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.9,
+   "r": 7,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Myanmar",
+   "tag": "DISPLACEMENT",
+   "body": "More than 4 million people are internally displaced and more than 1.6 million are refugees or asylum-seekers abroad, over 1.2 million of them in Bangladesh, per UNHCR data cited by Security Council Report (1 Dec).",
+   "src": "Security Council Report, 1 Dec 2026",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/myanmar-5.php",
+   "layer": "hotspot",
+   "lon": 96.5,
+   "lat": 20.0,
+   "r": 7,
+   "c": "Myanmar",
+   "sdg": [
+    2,
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Afghanistan",
+   "tag": "FOOD SECURITY · WINTER",
+   "body": "About 19.2 million people are expected to face acute food insecurity through the winter, per the latest IPC analysis cited by WFP (2 Dec). WFP reports an urgent need for $501 million to sustain food and nutrition support over six months.",
+   "src": "WFP via IPS News, 2 Dec 2026",
+   "url": "https://ipsnews.net/2026/12/millions-face-harsh-afghan-winter-as-funding-cuts-put-lives-at-risk",
+   "layer": "hotspot",
+   "lon": 66.0,
+   "lat": 34.0,
+   "r": 8,
+   "c": "Afghanistan",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Southern Africa",
+   "tag": "EL NIÑO · FOOD SECURITY",
+   "body": "FAO and WFP project that up to 3 million people in Zimbabwe, 2.6 million in Malawi and 1.8 million in Mozambique could face high acute food insecurity through March 2027 (27 Nov).",
+   "src": "FAO, 27 Nov 2026",
+   "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+   "layer": "climate",
+   "lon": 30.0,
+   "lat": -18.5,
+   "r": 6,
+   "c": "Zimbabwe",
+   "sdg": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "label": "Central America Dry Corridor",
+   "tag": "DROUGHT · FOOD SECURITY",
+   "body": "In Guatemala, 3.2 million people are projected to face high acute food insecurity from October 2026 to February 2027, per FAO and WFP (27 Nov). Crop losses topped 75% in many areas of the Dry Corridor.",
+   "src": "FAO, 27 Nov 2026",
+   "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+   "layer": "climate",
+   "lon": -90.4,
+   "lat": 14.8,
+   "r": 6,
+   "c": "Guatemala",
+   "sdg": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "label": "Peru and Ecuador floods",
+   "tag": "FLOODS · EL NIÑO",
+   "body": "More than 2,000 families have been affected in Piura, Peru, and Ecuador's risk management agency reports at least 34 deaths since late August, per AP reporting republished on 2 December.",
+   "src": "AP-based report via Yahoo News, 2 Dec 2026",
+   "url": "https://www.yahoo.com/news/weather-news/articles/perus-tumbes-river-swallows-part-182400098.html",
+   "layer": "disaster",
+   "lon": -80.6,
+   "lat": -5.2,
+   "r": 7,
+   "c": "Peru",
+   "sdg": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Mexico: Baja California floods",
+   "tag": "FLOODS · EVACUATIONS",
+   "body": "Flooding in Baja California left one person dead and one missing, with 231 people preventively evacuated in Tijuana, Ensenada and Playas de Rosarito, per PAHO monitoring citing civil protection and media reports (2 Dec).",
+   "src": "PAHO, 2 Dec 2026",
+   "url": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-december-2026",
+   "layer": "disaster",
+   "lon": -116.9,
+   "lat": 32.4,
+   "r": 5,
+   "c": "Mexico",
+   "sdg": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "UNHCR 2027 pledges",
+   "tag": "HUMANITARIAN FINANCE · REFUGEES",
+   "body": "Pledges of $1.587 billion were announced on 1 December, about 22% of the $7.1 billion UNHCR is seeking for 2027, as reported by Arab News.",
+   "src": "Arab News, 1 Dec 2026",
+   "url": "https://www.arabnews.pk/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3008679",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 7,
+   "c": "Switzerland",
+   "sdg": [
+    10,
+    16,
+    17
+   ]
+  },
+  {
+   "label": "Human development",
+   "tag": "DEVELOPMENT · MEASUREMENT",
+   "body": "The global Human Development Index rose by 0.001 in 2025, the smallest increase outside the pandemic years, per UNDP's Human Development Report 2026, released ahead of a 4 December launch in Bonn.",
+   "src": "UNDP, 1 Dec 2026",
+   "url": "https://hdr.undp.org/content/human-development-report-2026",
+   "layer": "fraud",
+   "lon": 7.1,
+   "lat": 50.73,
+   "r": 5,
+   "c": "Germany",
+   "sdg": [
+    3,
+    4,
+    8,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB guidance",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB has released new guidance on accounting for intangible assets, such as software, used to deliver public services, per Accounting Today (1 Dec). The Board is scheduled to meet in Manila from 8 to 10 December.",
+   "src": "Accounting Today, 1 Dec 2026",
+   "url": "https://www.accountingtoday.com/news/ipsasb-updates-guidance-on-intangible-assets",
+   "layer": "fraud",
+   "lon": 121.0,
+   "lat": 14.6,
+   "r": 5,
+   "c": "Philippines",
+   "sdg": [
+    9,
+    16,
+    17
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "UN News",
+    "d": "2 Dec 2026",
+    "t": "Famine warning signs reported in Somalia, South Sudan and Sudan.",
+    "tag": "hotspot",
+    "tl": "Horn of Africa",
+    "u": "https://news.un.org/en/story/2026/12/1168919"
+   },
+   {
+    "o": "UN News",
+    "d": "2 Dec 2026",
+    "t": "Yemen: more than 380,000 people displaced since August, per OCHA.",
+    "tag": "conflict",
+    "tl": "Yemen",
+    "u": "https://news.un.org/en/story/2026/12/1168917"
+   },
+   {
+    "o": "RFE/RL",
+    "d": "2 Dec 2026",
+    "t": "Ukraine: deaths, injuries and power cuts reported after strikes across several regions.",
+    "tag": "conflict",
+    "tl": "Ukraine",
+    "u": "https://www.rferl.org/a/ukraine-russia-strikes-war-kyiv/33912138.html"
+   },
+   {
+    "o": "US CDC",
+    "d": "1 Dec 2026",
+    "t": "DR Congo: 12,366 confirmed Ebola cases and 6,082 deaths as of 29 November.",
+    "tag": "hotspot",
+    "tl": "DR Congo",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   },
+   {
+    "o": "PAHO",
+    "d": "2 Dec 2026",
+    "t": "Flooding and preventive evacuations reported in Baja California, Mexico.",
+    "tag": "disaster",
+    "tl": "Mexico",
+    "u": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-december-2026"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "FAO",
+    "date": "27 Nov 2026",
+    "text": "FAO and WFP identify 16 hunger hotspots for December 2026 to May 2027, up from 13 in June.",
+    "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en"
+   },
+   {
+    "outlet": "UNDP",
+    "date": "1 Dec 2026",
+    "text": "Human Development Report 2026 reports near-stalled progress in 2025.",
+    "url": "https://hdr.undp.org/content/human-development-report-2026"
+   },
+   {
+    "outlet": "Security Council Report",
+    "date": "1 Dec 2026",
+    "text": "Myanmar: more than 4 million internally displaced, per UNHCR data.",
+    "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/myanmar-5.php"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "Arab News",
+    "date": "1 Dec 2026",
+    "text": "UNHCR: $1.587 billion pledged, about 22% of the 2027 requirement of $7.1 billion.",
+    "url": "https://www.arabnews.pk/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3008679"
+   },
+   {
+    "outlet": "European Commission",
+    "date": "2 Dec 2026",
+    "text": "EUR 93 million in humanitarian aid allocated for Yemen for 2027.",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-allocates-eur93-million-humanitarian-aid-yemen-2027-2026-12-02_en"
+   },
+   {
+    "outlet": "World Bank",
+    "date": "5 Nov 2026",
+    "text": "Developing-country external debt rose 5.5% to a record $9.4 trillion in 2025.",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🌊",
+    "n": "Baja California",
+    "d": "1 Dec",
+    "b": "FLOODS",
+    "t": "One death and one person missing; 231 people preventively evacuated.",
+    "s": "PAHO",
+    "u": "https://www.paho.org/en/natural-hazards-monitoring/natural-hazards-monitoring-2-december-2026"
+   },
+   {
+    "i": "🌊",
+    "n": "Peru and Ecuador",
+    "d": "2 Dec",
+    "b": "FLOODS",
+    "t": "More than 2,000 families affected in Piura; at least 34 deaths in Ecuador since late August.",
+    "s": "AP-based report via Yahoo News",
+    "u": "https://www.yahoo.com/news/weather-news/articles/perus-tumbes-river-swallows-part-182400098.html"
+   },
+   {
+    "i": "🌍",
+    "n": "Mexico M6.8",
+    "d": "30 Nov",
+    "b": "EARTHQUAKE",
+    "t": "Chiapas; seven injuries reported and school damage in at least 11 municipalities.",
+    "s": "The Nation (Thailand)",
+    "u": "https://www.nationthailand.com/news/world/40074122"
+   },
+   {
+    "i": "🦠",
+    "n": "Ebola, DR Congo",
+    "d": "29 Nov",
+    "b": "OUTBREAK",
+    "t": "12,366 confirmed cases and 6,082 deaths reported.",
+    "s": "US CDC",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   },
+   {
+    "i": "🌵",
+    "n": "Guatemala drought",
+    "d": "27 Nov",
+    "b": "DROUGHT",
+    "t": "3.2 million people projected to face high acute food insecurity (FAO–WFP).",
+    "s": "FAO",
+    "u": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en"
+   }
+  ],
+  "stats": [
+   {
+    "b": "$2.8B",
+    "small": "FUNDING GAP, HORN OF AFRICA",
+    "span": "Somalia, South Sudan and Sudan plans",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/12/1168919"
+   },
+   {
+    "b": "380,000+",
+    "small": "PEOPLE DISPLACED, YEMEN",
+    "span": "Since August, per OCHA",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/12/1168917"
+   },
+   {
+    "b": "22%",
+    "small": "UNHCR 2027 NEEDS PLEDGED",
+    "span": "$1.587 billion of $7.1 billion",
+    "s": "Arab News",
+    "u": "https://www.arabnews.pk/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3008679"
+   }
+  ],
+  "policy": [
+   {
+    "o": "UNDP",
+    "d": "1 Dec 2026",
+    "t": "Human Development Report 2026: global launch scheduled in Bonn on 4 December.",
+    "u": "https://hdr.undp.org/content/human-development-report-2026"
+   },
+   {
+    "o": "Accounting Today",
+    "d": "1 Dec 2026",
+    "t": "IPSASB releases guidance on intangible assets used to deliver public services.",
+    "u": "https://www.accountingtoday.com/news/ipsasb-updates-guidance-on-intangible-assets"
+   },
+   {
+    "o": "IPSASB",
+    "d": "28 Sep 2026",
+    "t": "IPSASB meeting set for 8 to 10 December in Manila.",
+    "u": "https://www.ipsasb.org/news-events/2026-09/ipsasb-enews-september-2026"
+   },
+   {
+    "o": "IPSASB",
+    "d": "28 Sep 2026",
+    "t": "Improvements to IPSAS, Volume 10, and amendments to IPSAS 40 take effect on 1 January 2028.",
+    "u": "https://www.ipsasb.org/news-events/2026-09/ipsasb-enews-september-2026"
+   },
+   {
+    "o": "IPSASB",
+    "d": "28 Sep 2026",
+    "t": "Amendments to IPSAS 31 on current operational value for intangible assets take effect on 1 January 2029.",
+    "u": "https://www.ipsasb.org/news-events/2026-09/ipsasb-enews-september-2026"
+   },
+   {
+    "o": "3Bi",
+    "d": "23 Oct 2026",
+    "t": "Loss and Damage Fund Board meets 15 to 18 December in the Philippines.",
+    "u": "https://3bisudan.org/publication/the-loss-and-damage-fund-has-set-aside-its-first-us20-million-sudan-has-three-requests-in-line-get-one-ready-for-december/"
+   }
+  ]
+ }
+}

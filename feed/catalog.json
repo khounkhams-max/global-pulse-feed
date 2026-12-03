@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-01T04:48:03Z",
+ "updated": "2026-12-03T04:42:55Z",
  "editions": [
+  {
+   "id": "2026-12-03",
+   "date": "3 Dec 2026",
+   "headline": "Famine warnings in Horn of Africa; Yemen displacement grows; UNHCR pledges $1.59bn",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-03.json"
+  },
   {
    "id": "2026-12-01",
    "date": "1 Dec 2026",
