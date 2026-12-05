@@ -1,0 +1,626 @@
+{
+ "id": "2026-12-05",
+ "date": "5 Dec 2026",
+ "headline": "Somalia cholera cases surge; Gaza shelters flooded; Horn of Africa gap $2.8bn",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 22,
+ "file": "ed-2026-12-05.json",
+ "brief": [
+  "Disease, winter storms, food insecurity and displacement shape the humanitarian picture on 5 December. WHO reports a rise of more than 60% in acute watery diarrhoea and suspected cholera cases in Somalia over three weeks, as floods continue to displace people. In Gaza, more than 2,800 shelters were flooded or damaged in renewed storms. Civilian harm is reported in Ukraine and Sudan, displacement continues in Yemen and Haiti, and the Ebola outbreak in the Democratic Republic of the Congo remains a major public health emergency.",
+  "Financing remains a central constraint. The reported gap for Somalia, South Sudan and Sudan is $2.8 billion, and UNHCR pledges cover about 22% of its 2027 requirement. The European Commission has announced EUR 175 million for Syria in 2027. In public finance, UNCTAD's debt management conference is scheduled in Geneva from 7 to 9 December and IPSASB is due to meet in Manila from 8 to 10 December."
+ ],
+ "bluf": [
+  "Somalia: suspected cholera and acute watery diarrhoea cases up more than 60% in three weeks; response plan 36% funded (UN News, 4 Dec).",
+  "Gaza: more than 2,800 shelters flooded or damaged in renewed storms (The Thursday Times, 4 Dec).",
+  "Food security: the reported funding gap for Somalia, South Sudan and Sudan is $2.8 billion (allAfrica, 4 Dec).",
+  "Civilian protection: at least 33 deaths and 217 injuries reported in Ukraine over three days (OHCHR Ukraine, 3 Dec).",
+  "Health: 12,484 confirmed Ebola cases and 6,162 deaths in the Democratic Republic of the Congo as of 1 December (US CDC)."
+ ],
+ "consider": [
+  "Plan for concurrent disease, flood, food security and displacement pressures, particularly where access is constrained.",
+  "Link water, sanitation and health measures in flood-affected areas with cholera risk.",
+  "Distinguish pledges, allocations, receipts and requirements when reporting funding positions.",
+  "Factor winter conditions into shelter, health and supply planning for Gaza, Afghanistan and Ukraine.",
+  "Follow the December debt management and public sector accounting meetings for items relevant to public financial management."
+ ],
+ "watch": [
+  "Somalia: cholera and diarrhoea trends and flood displacement.",
+  "Gaza: further winter weather, entry of shelter materials and equipment.",
+  "Horn of Africa: funding response and updated food security analyses.",
+  "Yemen: displacement figures, humanitarian access and funding.",
+  "Democratic Republic of the Congo: Ebola trends and access in Ituri.",
+  "UNCTAD debt management conference in Geneva, 7 to 9 December.",
+  "IPSASB meeting in Manila, 8 to 10 December."
+ ],
+ "items": [
+  {
+   "label": "Gaza: winter storms",
+   "tag": "FLOODS · SHELTER",
+   "body": "Renewed storms flooded or damaged more than 2,800 shelters, per the United Nations as reported on 4 December. Many displaced families remain in tents and makeshift shelters.",
+   "src": "The Thursday Times, 4 Dec 2026",
+   "url": "https://thursdaytimes.com/2026/12/04/news/international/gaza-storms-flood-damage-2800-shelters-un-says/",
+   "layer": "climate",
+   "lon": 34.3,
+   "lat": 31.35,
+   "r": 9,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Gaza: relief constraints",
+   "tag": "HUMANITARIAN ACCESS · SUPPLIES",
+   "body": "Current supplies can support only about 1,500 families, and shortages of heavy machinery, spare parts and engine oil are slowing floodwater removal, per the UN humanitarian office as reported on 4 December.",
+   "src": "The Thursday Times, 4 Dec 2026",
+   "url": "https://thursdaytimes.com/2026/12/04/news/international/gaza-storms-flood-damage-2800-shelters-un-says/",
+   "layer": "conflict",
+   "lon": 34.4,
+   "lat": 31.45,
+   "r": 8,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "West Bank",
+   "tag": "DISPLACEMENT · DEMOLITIONS",
+   "body": "In the occupied Palestinian territory, OCHA reports that the 44 remaining Palestinian-owned structures in Khirbet Samra, northern Jordan Valley, were demolished on 22 November, displacing the last 19 residents, including seven children.",
+   "src": "OCHA, listing dated 26 Nov 2026",
+   "url": "https://www.ochaopt.org/updates",
+   "layer": "hotspot",
+   "lon": 35.5,
+   "lat": 32.3,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: Blue Nile",
+   "tag": "DISPLACEMENT · FUNDING",
+   "body": "More than 257,000 people were reported displaced in Blue Nile, more than double the mid-October figure, per IOM figures cited by the United Nations (30 Nov). Sudan's appeal of nearly $2.9 billion was just over 51% funded.",
+   "src": "Sudan Tribune, 30 Nov 2026",
+   "url": "https://sudantribune.com/?p=321834",
+   "layer": "conflict",
+   "lon": 34.1,
+   "lat": 11.4,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    10,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "Sudan: food security",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "About 19.5 million people face acute hunger, including about 5 million at emergency levels, per WFP as cited by Darfur24 (4 Dec). WFP is seeking a further $520 million to reach 5.4 million people through April 2027.",
+   "src": "Darfur24, 4 Dec 2026",
+   "url": "https://darfur24.com/en/2026/12/04/beyond-survival-the-human-cost-of-displacement-in-sudan/",
+   "layer": "conflict",
+   "lon": 25.0,
+   "lat": 13.6,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Sudan: aid access",
+   "tag": "PROTECTION · HUMANITARIAN ACCESS",
+   "body": "A suspected drone strike hit a guesthouse in Nyala where humanitarian personnel were present; none were reported physically harmed. The United Nations reports more than 1,630 civilian deaths in drone attacks across Sudan this year (3 Dec).",
+   "src": "Al Jazeera, 3 Dec 2026",
+   "url": "https://aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+   "layer": "conflict",
+   "lon": 24.9,
+   "lat": 12.05,
+   "r": 7,
+   "c": "Sudan",
+   "sdg": [
+    3,
+    16
+   ]
+  },
+  {
+   "label": "South Sudan",
+   "tag": "FOOD SECURITY · FUNDING",
+   "body": "About 7.5 million people face high acute food insecurity, with a cholera outbreak under way, per the European Commission (4 Dec). It reports EUR 94 million in humanitarian aid for 2026, compared with EUR 106 million in 2025.",
+   "src": "European Commission, 4 Dec 2026",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-provides-eur94-million-humanitarian-aid-south-sudan-2026-2026-12-04_en",
+   "layer": "hotspot",
+   "lon": 31.6,
+   "lat": 7.9,
+   "r": 8,
+   "c": "S. Sudan",
+   "sdg": [
+    2,
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Somalia",
+   "tag": "CHOLERA · FLOODS",
+   "body": "Cases of acute watery diarrhoea and suspected cholera rose more than 60% in three weeks, per WHO (4 Dec). Flash floods have displaced more than 15,000 people since early October, and the response plan is 36% funded.",
+   "src": "UN News, 4 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168932",
+   "layer": "hotspot",
+   "lon": 45.3,
+   "lat": 3.5,
+   "r": 9,
+   "c": "Somalia",
+   "sdg": [
+    2,
+    3,
+    6,
+    13
+   ]
+  },
+  {
+   "label": "Horn of Africa financing",
+   "tag": "HUMANITARIAN FINANCE",
+   "body": "The funding gap for Somalia, South Sudan and Sudan is reported at $2.8 billion, with response plans less than half funded, per United Nations figures reported on 4 December. Poor rains, food and fuel prices and conflict are cited among the drivers of food insecurity.",
+   "src": "allAfrica, 4 Dec 2026",
+   "url": "https://allafrica.com/stories/202612040128.html",
+   "layer": "aid",
+   "lon": 39.0,
+   "lat": 8.5,
+   "r": 7,
+   "c": "Ethiopia",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "Yemen",
+   "tag": "DISPLACEMENT · FOOD SECURITY",
+   "body": "More than 380,000 people have been displaced since August, per OCHA (2 Dec); a national camp management unit reports 429,372 for August to November (4 Dec). More than 18 million face acute food insecurity, and this year's aid plan is less than a quarter funded.",
+   "src": "UN News, 2 Dec 2026; SANA, 4 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168917",
+   "layer": "conflict",
+   "lon": 44.0,
+   "lat": 14.5,
+   "r": 9,
+   "c": "Yemen",
+   "sdg": [
+    1,
+    2,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "CIVILIAN PROTECTION",
+   "body": "Authorities report at least 33 deaths and 217 injuries over three days in Kyiv, Kharkiv and Zaporizhzhia, per the UN human rights monitoring mission (3 Dec). The mission recorded at least 2,957 civilian deaths from January to October, 63% more than in the same period of 2025.",
+   "src": "OHCHR Ukraine, 3 Dec 2026",
+   "url": "https://ukraine.ohchr.org/en/node/595",
+   "layer": "conflict",
+   "lon": 32.0,
+   "lat": 48.5,
+   "r": 9,
+   "c": "Ukraine",
+   "sdg": [
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo Ebola",
+   "tag": "PUBLIC HEALTH EMERGENCY",
+   "body": "As of 1 December, 12,484 confirmed cases and 6,162 confirmed deaths had been reported in the Democratic Republic of the Congo, per the US CDC. National health institute figures reported by media on 4 December are higher: 12,550 cases and 6,209 deaths.",
+   "src": "US CDC, 3 Dec 2026",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+   "layer": "hotspot",
+   "lon": 29.2,
+   "lat": 0.5,
+   "r": 9,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "DR Congo: Ituri",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "Fighting in Djugu territory has displaced thousands, per MONUSCO as reported by UN News (26 Nov). The nearby Savo Plain displacement site hosts about 70,000 people.",
+   "src": "UN News, 26 Nov 2026",
+   "url": "https://news.un.org/en/story/2026/11/1168883",
+   "layer": "conflict",
+   "lon": 30.4,
+   "lat": 1.9,
+   "r": 7,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "DISPLACEMENT · ECONOMY",
+   "body": "About 1.5 million people are internally displaced, the highest figure recorded by IOM, which also reports more than 283,000 forced returns this year (1 Dec). An IMF statement reported on 3 December expects the economy to contract for an eighth consecutive year.",
+   "src": "UN News, 1 Dec 2026; Jamaica Observer, 3 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168907",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.9,
+   "r": 7,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    8,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Afghanistan",
+   "tag": "FOOD SECURITY · WINTER",
+   "body": "More than 19 million people are projected to face acute food insecurity by April 2027, per WFP as reported on 4 December. WFP says funding allows it to assist only 1 million of 5 million people at emergency levels, and it seeks $501 million through May 2027.",
+   "src": "Amu TV (WFP data), 4 Dec 2026",
+   "url": "https://amu.tv/258175",
+   "layer": "hotspot",
+   "lon": 66.0,
+   "lat": 34.0,
+   "r": 8,
+   "c": "Afghanistan",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Syria",
+   "tag": "HUMANITARIAN NEEDS · FUNDING",
+   "body": "The European Commission announced EUR 175 million in humanitarian aid for Syria for 2027 (3 Dec). It reports that 15.6 million people required humanitarian assistance in 2026 and that about 57% of hospitals are functional.",
+   "src": "European Commission, 3 Dec 2026",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-commits-eur175-million-humanitarian-aid-syria-2027-2026-12-03_en",
+   "layer": "aid",
+   "lon": 37.5,
+   "lat": 35.0,
+   "r": 7,
+   "c": "Syria",
+   "sdg": [
+    2,
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Southern Africa",
+   "tag": "EL NIÑO · FOOD SECURITY",
+   "body": "FAO and WFP project that up to 3 million people in Zimbabwe, 2.6 million in Malawi and 1.8 million in Mozambique could face high acute food insecurity through March 2027 (27 Nov).",
+   "src": "WFP, 27 Nov 2026",
+   "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+   "layer": "climate",
+   "lon": 30.0,
+   "lat": -18.5,
+   "r": 6,
+   "c": "Zimbabwe",
+   "sdg": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "label": "Central America Dry Corridor",
+   "tag": "DROUGHT · FOOD SECURITY",
+   "body": "The Dry Corridor has been added to the hunger hotspots. In Guatemala, 3.2 million people are projected to face high acute food insecurity from October 2026 to February 2027, per FAO and WFP (27 Nov).",
+   "src": "WFP, 27 Nov 2026",
+   "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+   "layer": "climate",
+   "lon": -90.4,
+   "lat": 14.8,
+   "r": 6,
+   "c": "Guatemala",
+   "sdg": [
+    1,
+    2,
+    13
+   ]
+  },
+  {
+   "label": "Peru and Ecuador floods",
+   "tag": "FLOODS · EL NIÑO",
+   "body": "About 2,000 families were reported affected in Piura, Peru. Ecuador's risk management authority reported 34 deaths and 47,000 people affected by rains as of 27 November.",
+   "src": "Al Jazeera, 28 Nov 2026",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+   "layer": "disaster",
+   "lon": -80.6,
+   "lat": -5.2,
+   "r": 7,
+   "c": "Peru",
+   "sdg": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "UNHCR 2027 pledges",
+   "tag": "HUMANITARIAN FINANCE · REFUGEES",
+   "body": "Donors pledged $1.587 billion at the 1 December conference, about 22% of the $7.1 billion UNHCR seeks for 2027, per AFP. For 2026, $2.9 billion has been raised against $8.5 billion sought.",
+   "src": "Arab News (AFP), 1 Dec 2026",
+   "url": "https://www.arabnews.com/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3014812",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 7,
+   "c": "Switzerland",
+   "sdg": [
+    10,
+    16,
+    17
+   ]
+  },
+  {
+   "label": "Developing-country debt",
+   "tag": "PUBLIC FINANCE · DEBT",
+   "body": "External debt of low- and middle-income countries reached a record $9.4 trillion in 2025, and debt service $1.4 trillion, per World Bank data reported on 16 November. UNCTAD's debt management conference is scheduled in Geneva from 7 to 9 December.",
+   "src": "Times of Oman, 16 Nov 2026; UNCTAD, accessed 5 Dec 2026",
+   "url": "https://timesofoman.com/article/179217-developing-countries-external-debt-hits-record-94-trillion-debt-payments-rise-for-fifth-year-world-bank",
+   "layer": "fraud",
+   "lon": 6.14,
+   "lat": 46.23,
+   "r": 6,
+   "c": "Switzerland",
+   "sdg": [
+    8,
+    10,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB meeting",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB is scheduled to meet from 8 to 10 December in Manila. On 1 December it published new guidance on the value of intangible assets in public service delivery.",
+   "src": "IPSASB, accessed 5 Dec 2026",
+   "url": "https://www.ipsasb.org/",
+   "layer": "fraud",
+   "lon": 121.0,
+   "lat": 14.6,
+   "r": 5,
+   "c": "Philippines",
+   "sdg": [
+    16,
+    17
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "UN News",
+    "d": "4 Dec 2026",
+    "t": "Somalia: suspected cholera and diarrhoea cases up more than 60% in three weeks.",
+    "tag": "hotspot",
+    "tl": "Somalia",
+    "u": "https://news.un.org/en/story/2026/12/1168932"
+   },
+   {
+    "o": "The Thursday Times",
+    "d": "4 Dec 2026",
+    "t": "Gaza: more than 2,800 shelters flooded or damaged in renewed storms.",
+    "tag": "climate",
+    "tl": "Gaza",
+    "u": "https://thursdaytimes.com/2026/12/04/news/international/gaza-storms-flood-damage-2800-shelters-un-says/"
+   },
+   {
+    "o": "OHCHR Ukraine",
+    "d": "3 Dec 2026",
+    "t": "At least 33 deaths and 217 injuries reported over three days.",
+    "tag": "conflict",
+    "tl": "Ukraine",
+    "u": "https://ukraine.ohchr.org/en/node/595"
+   },
+   {
+    "o": "Amu TV",
+    "d": "4 Dec 2026",
+    "t": "Afghanistan: more than 19 million projected to face acute food insecurity, per WFP.",
+    "tag": "hotspot",
+    "tl": "Afghanistan",
+    "u": "https://amu.tv/258175"
+   },
+   {
+    "o": "US CDC",
+    "d": "3 Dec 2026",
+    "t": "DR Congo: 12,484 confirmed Ebola cases and 6,162 deaths as of 1 December.",
+    "tag": "hotspot",
+    "tl": "DR Congo",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "WFP",
+    "date": "27 Nov 2026",
+    "text": "FAO and WFP identify 16 hunger hotspots for December 2026 to May 2027, up from 13 in June.",
+    "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+   },
+   {
+    "outlet": "UNRIC",
+    "date": "Dec 2026",
+    "text": "Human Development Report 2026 records a 0.001 rise in the global Human Development Index in 2025.",
+    "url": "https://unric.org/en/human-development-report-2026-global-slowdown/"
+   },
+   {
+    "outlet": "UN News",
+    "date": "1 Dec 2026",
+    "text": "Haiti: about 1.5 million people internally displaced, per IOM.",
+    "url": "https://news.un.org/en/story/2026/12/1168907"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "European Commission",
+    "date": "3 Dec 2026",
+    "text": "EUR 175 million in humanitarian aid announced for Syria for 2027.",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-commits-eur175-million-humanitarian-aid-syria-2027-2026-12-03_en"
+   },
+   {
+    "outlet": "Arab News (AFP)",
+    "date": "1 Dec 2026",
+    "text": "UNHCR: $1.587 billion pledged, about 22% of the 2027 requirement of $7.1 billion.",
+    "url": "https://www.arabnews.com/world/unhcr-gets-more-than-15-bn-in-pledges-for-2027-3014812"
+   },
+   {
+    "outlet": "WFP",
+    "date": "27 Nov 2026",
+    "text": "Food security and nutrition aid in the five highest-concern hotspots fell 62% from 2022 to 2025, per FAO and WFP.",
+    "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🌊",
+    "n": "Gaza storm",
+    "d": "4 Dec",
+    "b": "FLOODS",
+    "t": "More than 2,800 shelters flooded or damaged.",
+    "s": "The Thursday Times",
+    "u": "https://thursdaytimes.com/2026/12/04/news/international/gaza-storms-flood-damage-2800-shelters-un-says/"
+   },
+   {
+    "i": "🌊",
+    "n": "Somalia",
+    "d": "4 Dec",
+    "b": "FLOODS",
+    "t": "More than 15,000 people displaced by flash floods since early October.",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/12/1168932"
+   },
+   {
+    "i": "🌊",
+    "n": "Southern California",
+    "d": "2 Dec",
+    "b": "FLOODS",
+    "t": "Heavy rain and flooding; one person presumed dead at time of report.",
+    "s": "Insurance Journal",
+    "u": "https://www.insurancejournal.com/news/west/2026/12/02/894229.htm"
+   },
+   {
+    "i": "🌍",
+    "n": "Mexico M6.8",
+    "d": "30 Nov",
+    "b": "EARTHQUAKE",
+    "t": "Chiapas; early reports of cracked buildings and no deaths.",
+    "s": "Latin Times",
+    "u": "https://www.latintimes.com/chiapas-magnitude-68-earthquake-mexico-city-alert-602036"
+   },
+   {
+    "i": "🌊",
+    "n": "Peru and Ecuador",
+    "d": "28 Nov",
+    "b": "FLOODS",
+    "t": "About 2,000 families affected in Piura; 47,000 people affected in Ecuador.",
+    "s": "Al Jazeera",
+    "u": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador"
+   },
+   {
+    "i": "🦠",
+    "n": "Ebola, DR Congo",
+    "d": "1 Dec",
+    "b": "OUTBREAK",
+    "t": "12,484 confirmed cases and 6,162 deaths reported.",
+    "s": "US CDC",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   }
+  ],
+  "stats": [
+   {
+    "b": "60%+",
+    "small": "RISE IN DIARRHOEAL CASES",
+    "span": "Somalia, three weeks, including suspected cholera",
+    "s": "UN News",
+    "u": "https://news.un.org/en/story/2026/12/1168932"
+   },
+   {
+    "b": "$2.8B",
+    "small": "FUNDING GAP, HORN OF AFRICA",
+    "span": "Somalia, South Sudan and Sudan",
+    "s": "allAfrica",
+    "u": "https://allafrica.com/stories/202612040128.html"
+   },
+   {
+    "b": "2,800+",
+    "small": "SHELTERS FLOODED OR DAMAGED",
+    "span": "Gaza, renewed storms",
+    "s": "The Thursday Times",
+    "u": "https://thursdaytimes.com/2026/12/04/news/international/gaza-storms-flood-damage-2800-shelters-un-says/"
+   }
+  ],
+  "policy": [
+   {
+    "o": "UNCTAD",
+    "d": "5 Dec 2026",
+    "t": "15th International Debt Management Conference scheduled for 7 to 9 December in Geneva.",
+    "u": "https://unctad.org/meeting/international-debt-management-conference-15th-session"
+   },
+   {
+    "o": "IPSASB",
+    "d": "5 Dec 2026",
+    "t": "IPSASB meeting scheduled for 8 to 10 December in Manila.",
+    "u": "https://www.ipsasb.org/"
+   },
+   {
+    "o": "IPSASB",
+    "d": "1 Dec 2026",
+    "t": "New guidance published on the value of intangible assets in public service delivery.",
+    "u": "https://www.ipsasb.org/"
+   },
+   {
+    "o": "IPSASB",
+    "d": "18 Nov 2026",
+    "t": "New guidance published on making better use of financial data in government.",
+    "u": "https://www.ipsasb.org/"
+   },
+   {
+    "o": "Jamaica Observer (IMF data)",
+    "d": "3 Dec 2026",
+    "t": "Haiti: IMF reports reform progress and urges tax, spending and anti-corruption measures.",
+    "u": "https://jamaicaobserver.com/2026/12/03/haiti-faces-eighth-straight-year-economic-decline-despite-imf-reform-progress"
+   },
+   {
+    "o": "UNRIC",
+    "d": "Dec 2026",
+    "t": "Human Development Report 2026: global launch scheduled in Bonn on 4 December.",
+    "u": "https://unric.org/en/human-development-report-2026-global-slowdown/"
+   }
+  ]
+ }
+}
