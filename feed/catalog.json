@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09T04:41:11Z",
+ "updated": "2026-12-10T04:45:07Z",
  "editions": [
+  {
+   "id": "2026-12-10",
+   "date": "10 Dec 2026",
+   "headline": "Gaza floods strain shelter; civilian harm in Ukraine at highest since 2022, per UN report; Myanmar appeal of $2 billion; Somalia funding falls; Ebola nears 13,000 cases; debt conference concludes",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-10.json"
+  },
   {
    "id": "2026-12-09",
    "date": "9 Dec 2026",
