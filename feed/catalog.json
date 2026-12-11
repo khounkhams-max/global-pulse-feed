@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-10T04:45:07Z",
+ "updated": "2026-12-11T04:47:46Z",
  "editions": [
+  {
+   "id": "2026-12-11",
+   "date": "11 Dec 2026",
+   "headline": "South Sudan analysis projects 8.7 million facing severe food insecurity; storm deaths reported in Gaza; Cyclone Kaani reaches Maldives; strikes injure civilians in Ukraine; Ebola cases pass 13,000",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-11.json"
+  },
   {
    "id": "2026-12-10",
    "date": "10 Dec 2026",

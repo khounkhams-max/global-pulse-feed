@@ -1,0 +1,619 @@
+{
+ "id": "2026-12-11",
+ "date": "11 Dec 2026",
+ "headline": "South Sudan analysis projects 8.7 million facing severe food insecurity; storm deaths reported in Gaza; Cyclone Kaani reaches Maldives; strikes injure civilians in Ukraine; Ebola cases pass 13,000",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 22,
+ "file": "ed-2026-12-11.json",
+ "brief": [
+  "The humanitarian picture on 11 December is marked by severe weather, rising food insecurity and continuing hostilities. A new IPC analysis projects that at least 8.7 million people in South Sudan will face severe food insecurity from April to July 2027 (10 Dec). In Gaza, four storm-related deaths were reported on 10 December (Reuters). Cyclone Kaani made landfall in the Maldives early on 11 December after flooding in Sri Lanka. Missile strikes in Ukraine on 10 December reportedly injured at least 25 people. IOM reports further displacement in Sudan's Kordofan region, and Reuters reports that confirmed Ebola cases in the Democratic Republic of the Congo now exceed 13,000.",
+  "On financing, the 2027 global humanitarian appeal stands at $37 billion (7 Dec), including $2 billion for Myanmar, while Somalia's 2026 appeal is reported 36% funded and Sudan's about 51% funded. UNCTAD's debt management conference in Geneva (7 to 9 December) highlighted rising interest costs in developing countries, and IPSASB has recently announced new guidance and a search for volunteer members. Items on Haiti, Afghanistan, Syria and parts of other situations carry forward earlier figures with their original dates."
+ ],
+ "bluf": [
+  "South Sudan: at least 8.7 million people projected to face severe food insecurity in April to July 2027, with a risk of famine in parts of five counties under certain conditions (IPC, 10 Dec).",
+  "Gaza: more than 120,000 tents flooded or damaged and further storm-related deaths reported (Reuters, 10 Dec); over half of winter shelter funding is still needed (OCHA, 7 Dec).",
+  "Maldives and Sri Lanka: Cyclone Kaani led to relocations in the Maldives (11 Dec); 40,560 people affected in Sri Lanka (Disaster Management Centre, 10 Dec).",
+  "Ebola: more than 13,000 confirmed cases per government data (Reuters, 10 Dec); WHO reports insecurity as the greatest obstacle to the response (9 Dec).",
+  "Sudan: about 440,000 people displaced from Kordofan in 13 months (IOM, 10 Dec); the 2026 response plan is about 51% funded (OCHA figures, reported 8 Dec)."
+ ],
+ "consider": [
+  "Review lean-season preparedness and access planning for South Sudan in light of the new IPC projection.",
+  "Weigh winter, flood and cyclone exposure alongside funding gaps in shelter, health and water priorities.",
+  "Treat differing counts for Gaza storm impact, Yemen displacement and Ebola cases as indicative, given differing sources and cut-off dates.",
+  "Link outbreak response planning with access constraints, displacement and the safety of health personnel.",
+  "Distinguish appeals, pledges and funds received when comparing 2026 coverage with 2027 requirements."
+ ],
+ "watch": [
+  "Maldives: damage and displacement assessments after Cyclone Kaani.",
+  "South Sudan: the IPC Famine Review Committee findings and humanitarian access.",
+  "Gaza: rainfall, building safety, shelter material entry and hospital fuel.",
+  "Democratic Republic of the Congo: Ebola case trends and access in Ituri and North Kivu.",
+  "Sudan: displacement in Kordofan, Darfur and Blue Nile.",
+  "Ukraine: power and water disruption during winter.",
+  "Ecuador and Peru: further rain, flooding and landslides."
+ ],
+ "items": [
+  {
+   "label": "Gaza: winter floods",
+   "tag": "STORMS · SHELTER",
+   "body": "Four people, including a child, were reported to have died in rain and wind-related incidents on 10 December. Health authorities in Gaza had linked 13 deaths in the past month to storms and cold (9 Dec), and local authorities report more than 120,000 tents flooded or damaged, affecting more than 220,000 displaced people (Reuters, 10 Dec). The Israeli body coordinating aid entry reports that it has facilitated more than 114,000 tents. OCHA states that over half of winter shelter funding is still needed (7 Dec).",
+   "src": "Business Day (Reuters), 10 Dec 2026; UN News (OCHA), 7 Dec 2026",
+   "url": "https://www.businessday.co.za/world/middle-east/2026-12-10-gaza-floods-kill-four-amid-shelter-crisis-and-building-collapses/",
+   "layer": "climate",
+   "lon": 34.3,
+   "lat": 31.35,
+   "r": 10,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Gaza: health and fuel",
+   "tag": "HEALTH · HUMANITARIAN ACCESS",
+   "body": "WHO reports more than 570 suspected meningitis cases since mid-October, about four times the level of the same period last year, with babies accounting for 70% of cases and three deaths reported (4 Dec). WHO warns that 40 hospitals are about to lose fuel and that it spends about $1.5 million a month on fuel for health facilities.",
+   "src": "UN News (WHO), 4 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168934",
+   "layer": "conflict",
+   "lon": 34.4,
+   "lat": 31.45,
+   "r": 8,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "West Bank",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "OCHA reports more than 150 settler attacks across 80 communities that damaged water pipelines, reservoirs, wells and springs from early 2026 to the end of October (7 Dec). In the week of 24 to 30 November, 110 Palestinians were reported displaced (OCHA, 3 Dec).",
+   "src": "UN News (OCHA), 7 Dec 2026; OCHA, situation report of 3 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168951",
+   "layer": "hotspot",
+   "lon": 35.5,
+   "lat": 32.3,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    6,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: Blue Nile",
+   "tag": "DISPLACEMENT · FUNDING",
+   "body": "More than 257,000 people have been displaced from Blue Nile since the start of the year, more than double the figure reported in mid-October, per IOM (UN News, 9 Dec). IOM also reported about 8,300 families leaving Baw locality in one week (Darfur24, 8 Dec). The 2026 response plan of about $2.9 billion had received about $1.47 billion, or 51%, per OCHA.",
+   "src": "UN News, 9 Dec 2026; Darfur24, 8 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168971",
+   "layer": "conflict",
+   "lon": 34.1,
+   "lat": 11.4,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    10,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "Sudan: food security",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "About 19.5 million people face acute hunger, including about 5 million at emergency levels, per WFP as cited by Darfur24 (4 Dec). WFP is seeking a further $520 million to reach 5.4 million people through April 2027. The 2027 Global Humanitarian Overview lists a $3.3 billion requirement for Sudan (7 Dec).",
+   "src": "Darfur24, 4 Dec 2026; Hurriyet Daily News (UN), 7 Dec 2026",
+   "url": "https://darfur24.com/en/2026/12/04/beyond-survival-the-human-cost-of-displacement-in-sudan/",
+   "layer": "conflict",
+   "lon": 25.0,
+   "lat": 13.6,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "Sudan: Kordofan and Darfur",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "IOM reports that 439,791 people were displaced from the three Kordofan states between late October 2025 and 30 November 2026, up 15% in about five weeks (10 Dec). A further 4,745 people were displaced in North and South Kordofan and North Darfur on 7 and 8 December. Local sources cited by the United Nations reported more than 20 civilian deaths in attacks on villages in South Kordofan on 7 December.",
+   "src": "Yeni Safak (IOM), 10 Dec 2026; Tafs.uz (IOM), 10 Dec 2026; Radio Tamazuj (UN), 10 Dec 2026",
+   "url": "https://en.yenisafak.com/world/nearly-440000-displaced-from-sudans-kordofan-in-13-months-iom-says-3726542",
+   "layer": "conflict",
+   "lon": 28.4,
+   "lat": 12.2,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "South Sudan",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "A new IPC analysis released with UN food agencies on 10 December projects that at least 8.7 million people (58% of those assessed) will face severe food insecurity from April to July 2027, including about 111,000 at catastrophe level. About 2.2 million young children are projected to have acute malnutrition between July 2026 and June 2027. Eight areas in five counties face a risk of famine if hostilities escalate, floods isolate communities or access is disrupted.",
+   "src": "Eye Radio (IPC, FAO and WFP statement), 10 Dec 2026",
+   "url": "https://eyeradio.org/8-7-million-people-in-south-sudan-face-severe-hunger-in-2027-un-agencies-warn/",
+   "layer": "hotspot",
+   "lon": 31.6,
+   "lat": 7.9,
+   "r": 9,
+   "c": "S. Sudan",
+   "sdg": [
+    2,
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Somalia",
+   "tag": "FUNDING CUTS · MALNUTRITION",
+   "body": "The 2026 appeal of $852 million is 36% funded and the 2027 appeal is $1.4 billion (UN News, 8 Dec). Two million children under five have acute malnutrition and 233 nutrition centres have closed. WHO reported 2,514 cases of acute watery diarrhoea and suspected cholera in one week, the highest weekly figure of 2026 (4 Dec).",
+   "src": "UN News (OCHA), 8 Dec 2026; UN News (WHO), 4 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168963",
+   "layer": "hotspot",
+   "lon": 45.3,
+   "lat": 3.5,
+   "r": 9,
+   "c": "Somalia",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Yemen",
+   "tag": "DISPLACEMENT · FOOD SECURITY",
+   "body": "Nearly 400,000 people have been displaced since early August, more than a third of them in Taiz governorate, per the United Nations (9 Dec); the government displacement unit reported more than 429,000 from August to November, including about 15,500 families beyond the reach of assistance (The New Arab, 3 Dec). The cost of a food basket has risen 75%, and WFP can no longer reach more than 635,000 people in three governorates (UN News, 9 Dec).",
+   "src": "UN News, 9 Dec 2026; The New Arab, 3 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168971",
+   "layer": "conflict",
+   "lon": 44.0,
+   "lat": 14.5,
+   "r": 9,
+   "c": "Yemen",
+   "sdg": [
+    1,
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "CIVILIAN PROTECTION",
+   "body": "Missile strikes on the evening of 10 December reportedly injured at least 25 people in Kyiv, Zaporizhzhia and Odesa and disrupted power and water in parts of Kyiv (Reuters, 10 Dec). A UN human rights report records at least 2,087 civilian deaths and 12,390 injuries in government-controlled areas from June to November, 76% higher than a year earlier (OHCHR, 9 Dec). It also cites 427 civilian deaths reported by authorities in the Russian Federation, which it could not verify.",
+   "src": "N Globe (Reuters), 10 Dec 2026; The Spokesman-Review (Reuters), 10 Dec 2026; UN News (OHCHR), 9 Dec 2026",
+   "url": "https://nglobenews.com/en/article/ukraine-kyiv-zaporizhzhia-odesa-russian-missile-strikes-25-injured-2026-12-10",
+   "layer": "conflict",
+   "lon": 32.0,
+   "lat": 48.5,
+   "r": 9,
+   "c": "Ukraine",
+   "sdg": [
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo Ebola",
+   "tag": "PUBLIC HEALTH EMERGENCY",
+   "body": "Government data show more than 13,000 confirmed cases in the Democratic Republic of the Congo (Reuters, 10 Dec); US CDC lists 12,888 confirmed cases and 6,416 deaths there as of 7 December. WHO identifies insecurity as the greatest obstacle, has verified 119 attacks on health care since May and has asked for truces of at least six months (9 Dec).",
+   "src": "The Daily Guardian (Reuters), 10 Dec 2026; US CDC, 9 Dec 2026; WHO, 9 Dec 2026",
+   "url": "https://thedailyguardian.com/world/update-1-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response-782647/",
+   "layer": "hotspot",
+   "lon": 29.2,
+   "lat": 0.5,
+   "r": 9,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    6,
+    16,
+    17
+   ]
+  },
+  {
+   "label": "DR Congo: Kivu displacement",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "WHO reports that attacks in November displaced more than 34,000 people around Cantine and Mabalako in North Kivu (9 Dec). In South Kivu, fighting near Uvira has displaced people towards Burundi; the International Rescue Committee reported at least 1,725 crossings from 30 November (3 Dec), and no consolidated total was found.",
+   "src": "WHO, 9 Dec 2026; Al Jazeera, 6 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+   "layer": "conflict",
+   "lon": 29.1,
+   "lat": -3.4,
+   "r": 7,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "DISPLACEMENT · ECONOMY",
+   "body": "About 1.5 million people are internally displaced, the highest figure recorded by IOM, which also reports more than 283,000 forced returns this year (1 Dec).",
+   "src": "UN News, 1 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168907",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.9,
+   "r": 7,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Afghanistan",
+   "tag": "FOOD SECURITY · WINTER",
+   "body": "WFP reports that 19.2 million people (almost 40% of the population) are expected to face acute food insecurity this winter, including more than 5 million at emergency levels, and that it has resources to reach only 1 million (2 Dec). It seeks $501 million for the next six months.",
+   "src": "WFP via IPS News, 2 Dec 2026",
+   "url": "https://www.ipsnews.net/2026/12/millions-face-harsh-afghan-winter-as-funding-cuts-put-lives-at-risk/",
+   "layer": "hotspot",
+   "lon": 66.0,
+   "lat": 34.0,
+   "r": 8,
+   "c": "Afghanistan",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Myanmar",
+   "tag": "HUMANITARIAN FINANCE · APPEAL",
+   "body": "The United Nations and partners appeal for $2 billion to assist 11.1 million people in 2027, out of 14.8 million expected to need assistance; over 4 million people are internally displaced (UN News, 9 Dec). The previous year's response was 52% funded as of 30 November.",
+   "src": "UN News, 9 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168971",
+   "layer": "hotspot",
+   "lon": 96.0,
+   "lat": 21.0,
+   "r": 8,
+   "c": "Myanmar",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Syria",
+   "tag": "HUMANITARIAN NEEDS · FUNDING",
+   "body": "The European Commission announced EUR 175 million in humanitarian aid for Syria for 2027 (3 Dec). It reports that 15.6 million people required humanitarian assistance in 2026 and that about 57% of hospitals are functional. The 2027 Global Humanitarian Overview lists $2.9 billion for Syria plus $2.7 billion for a regional plan on resilience and return of Syrian refugees (7 Dec).",
+   "src": "European Commission, 3 Dec 2026; Hurriyet Daily News (UN), 7 Dec 2026",
+   "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-commits-eur175-million-humanitarian-aid-syria-2027-2026-12-03_en",
+   "layer": "aid",
+   "lon": 37.5,
+   "lat": 35.0,
+   "r": 7,
+   "c": "Syria",
+   "sdg": [
+    2,
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Maldives: Cyclone Kaani",
+   "tag": "CYCLONE · EVACUATION",
+   "body": "Cyclone Kaani made landfall in Laamu atoll early on 11 December, with maximum sustained winds of 110 to 120 km/h per the India Meteorological Department. More than 4,240 people were reported relocated to temporary shelters in Laamu and Thaa atolls, and no injuries or casualties had been reported as of 8 a.m.",
+   "src": "Maldives Independent, 11 Dec 2026",
+   "url": "https://maldivesindependent.com/kaani",
+   "layer": "disaster",
+   "lon": 73.5,
+   "lat": 1.9,
+   "r": 8,
+   "c": "",
+   "sdg": [
+    3,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Sri Lanka: floods",
+   "tag": "FLOODS · DISPLACEMENT",
+   "body": "Weather linked to the system that became Cyclone Kaani has affected 40,560 people in 22 districts, with 2,412 people in 42 safety centres and 252 houses damaged, per the Disaster Management Centre. One person was reported injured and one missing, with no deaths reported (10 Dec).",
+   "src": "Colombo Times (Disaster Management Centre), 10 Dec 2026",
+   "url": "https://colombotimes.net/around-40000-people-affected-by-floods-in-sri-lanka/",
+   "layer": "disaster",
+   "lon": 81.0,
+   "lat": 7.9,
+   "r": 7,
+   "c": "Sri Lanka",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Ecuador and Peru: floods",
+   "tag": "EL NIÑO · FLOODS",
+   "body": "A landslide in Ecuador caused the deaths of five children, and flooding has affected more than 9,000 people and displaced over 160 families, according to authorities (AccuWeather, 7 Dec). Ecuador reports 46 weather-related deaths since 29 August; heavy rain has also been reported in Piura, Peru.",
+   "src": "AccuWeather (AP and national authorities), 7 Dec 2026",
+   "url": "https://www.accuweather.com/en/weather-news/landslide-kills-5-children-in-ecuador-as-el-ni%C3%B1o-rains-flood-peru/1969957",
+   "layer": "disaster",
+   "lon": -79.9,
+   "lat": -0.9,
+   "r": 6,
+   "c": "Ecuador",
+   "sdg": [
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Global Humanitarian Overview 2027",
+   "tag": "HUMANITARIAN FINANCE · APPEAL",
+   "body": "The United Nations launched on 7 December a 2027 appeal of $37 billion to assist 148 million people in the greatest need, out of about 234 million estimated to need assistance, an increase of about $4 billion on the previous year. The largest requirements are for the occupied Palestinian territory ($4.6 billion), Sudan ($3.3 billion), Syria ($2.9 billion) and Ukraine ($2.7 billion). The 2026 appeal is reported 45% funded; the UN humanitarian agency states that tens of millions of people will remain without assistance, and reports about 1,800 health facilities closed in the first half of 2026 and at least 117 aid worker deaths in the first eleven months.",
+   "src": "Hurriyet Daily News (UN statement), 7 Dec 2026",
+   "url": "https://www.hurriyetdailynews.com/un-appeals-for-37-bln-for-humanitarian-aid-in-2027-230245",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 9,
+   "c": "Switzerland",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "Developing-country debt",
+   "tag": "PUBLIC FINANCE · DEBT",
+   "body": "At its debt management conference in Geneva (7 to 9 December), UNCTAD reported that government interest payments in developing countries rose 102% between 2014 and 2024 while revenues grew 39%, and that 3.7 billion people live in countries spending more on interest than on health or education (7 Dec). UNCTAD also reports that 31 developing countries have joined the new Borrowers' Platform (8 Dec).",
+   "src": "UNCTAD, 7 and 8 Dec 2026",
+   "url": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference",
+   "layer": "fraud",
+   "lon": 6.14,
+   "lat": 46.23,
+   "r": 6,
+   "c": "Switzerland",
+   "sdg": [
+    8,
+    10,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB updates",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB announced on 7 December a global search for volunteer members and on 1 December published guidance on the value of intangible assets in public service delivery. On 23 November it announced new projects and implementation support in response to public sector priorities.",
+   "src": "IPSASB, 23 Nov to 7 Dec 2026",
+   "url": "https://www.ipsasb.org/news-events/2026-12/global-search-volunteer-members-join-ipsasb",
+   "layer": "fraud",
+   "lon": -79.4,
+   "lat": 43.7,
+   "r": 5,
+   "c": "Canada",
+   "sdg": [
+    16,
+    17
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "Eye Radio (IPC)",
+    "d": "10 Dec 2026",
+    "t": "South Sudan: 8.7 million people projected to face severe food insecurity in 2027.",
+    "tag": "hotspot",
+    "tl": "South Sudan",
+    "u": "https://eyeradio.org/8-7-million-people-in-south-sudan-face-severe-hunger-in-2027-un-agencies-warn/"
+   },
+   {
+    "o": "Reuters",
+    "d": "10 Dec 2026",
+    "t": "Gaza: further storm-related deaths reported; many tents flooded or damaged.",
+    "tag": "climate",
+    "tl": "Gaza",
+    "u": "https://www.businessday.co.za/world/middle-east/2026-12-10-gaza-floods-kill-four-amid-shelter-crisis-and-building-collapses/"
+   },
+   {
+    "o": "Maldives Independent",
+    "d": "11 Dec 2026",
+    "t": "Maldives: Cyclone Kaani makes landfall in Laamu atoll.",
+    "tag": "disaster",
+    "tl": "Maldives",
+    "u": "https://maldivesindependent.com/kaani"
+   },
+   {
+    "o": "Reuters",
+    "d": "10 Dec 2026",
+    "t": "Ukraine: missile strikes reportedly injure at least 25 people in three cities.",
+    "tag": "conflict",
+    "tl": "Ukraine",
+    "u": "https://nglobenews.com/en/article/ukraine-kyiv-zaporizhzhia-odesa-russian-missile-strikes-25-injured-2026-12-10"
+   },
+   {
+    "o": "Reuters",
+    "d": "10 Dec 2026",
+    "t": "DR Congo: confirmed Ebola cases exceed 13,000, government data show.",
+    "tag": "hotspot",
+    "tl": "DR Congo",
+    "u": "https://thedailyguardian.com/world/update-1-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response-782647/"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "Yeni Safak (IOM)",
+    "date": "10 Dec 2026",
+    "text": "Sudan: nearly 440,000 people displaced from Kordofan in 13 months, per IOM.",
+    "url": "https://en.yenisafak.com/world/nearly-440000-displaced-from-sudans-kordofan-in-13-months-iom-says-3726542"
+   },
+   {
+    "outlet": "Radio Tamazuj (UN)",
+    "date": "10 Dec 2026",
+    "text": "Sudan: civilian deaths and further displacement reported in South Kordofan.",
+    "url": "https://www.radiotamazuj.org/en/news/article/un-sudan-hostilities-killing-civilians-displacing-thousands"
+   },
+   {
+    "outlet": "Al Jazeera",
+    "date": "10 Dec 2026",
+    "text": "occupied Palestinian territory: storms continue to affect displaced people in Gaza.",
+    "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "UNCTAD",
+    "date": "7 Dec 2026",
+    "text": "Developing countries face an annual SDG financing gap of about $4.3 trillion.",
+    "url": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference"
+   },
+   {
+    "outlet": "UN News",
+    "date": "8 Dec 2026",
+    "text": "Somalia: 2027 appeal of $1.4 billion; 2026 appeal of $852 million is 36% funded.",
+    "url": "https://news.un.org/en/story/2026/12/1168963"
+   },
+   {
+    "outlet": "Hurriyet Daily News (UN)",
+    "date": "7 Dec 2026",
+    "text": "2027 appeal: $37 billion to assist 148 million people.",
+    "url": "https://www.hurriyetdailynews.com/un-appeals-for-37-bln-for-humanitarian-aid-in-2027-230245"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🌀",
+    "n": "Cyclone Kaani, Maldives",
+    "d": "11 Dec",
+    "b": "CYCLONE",
+    "t": "More than 4,240 people reported relocated; no casualties reported as of 8 a.m.",
+    "s": "Maldives Independent",
+    "u": "https://maldivesindependent.com/kaani"
+   },
+   {
+    "i": "🌊",
+    "n": "Sri Lanka",
+    "d": "10 Dec",
+    "b": "FLOODS",
+    "t": "40,560 people affected in 22 districts.",
+    "s": "Disaster Management Centre",
+    "u": "https://colombotimes.net/around-40000-people-affected-by-floods-in-sri-lanka/"
+   },
+   {
+    "i": "🌧️",
+    "n": "Gaza storms",
+    "d": "10 Dec",
+    "b": "STORMS",
+    "t": "More than 120,000 tents reported flooded or damaged.",
+    "s": "Reuters",
+    "u": "https://www.businessday.co.za/world/middle-east/2026-12-10-gaza-floods-kill-four-amid-shelter-crisis-and-building-collapses/"
+   },
+   {
+    "i": "🌊",
+    "n": "Ecuador",
+    "d": "7 Dec",
+    "b": "FLOODS",
+    "t": "More than 9,000 people affected; five children died in a landslide, per authorities.",
+    "s": "AccuWeather",
+    "u": "https://www.accuweather.com/en/weather-news/landslide-kills-5-children-in-ecuador-as-el-ni%C3%B1o-rains-flood-peru/1969957"
+   },
+   {
+    "i": "🦠",
+    "n": "Ebola, DR Congo",
+    "d": "10 Dec",
+    "b": "OUTBREAK",
+    "t": "Confirmed cases reported above 13,000.",
+    "s": "Reuters",
+    "u": "https://thedailyguardian.com/world/update-1-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response-782647/"
+   }
+  ],
+  "stats": [
+   {
+    "b": "8.7M",
+    "small": "SOUTH SUDAN PROJECTION",
+    "span": "People facing severe food insecurity, April to July 2027",
+    "s": "IPC via Eye Radio",
+    "u": "https://eyeradio.org/8-7-million-people-in-south-sudan-face-severe-hunger-in-2027-un-agencies-warn/"
+   },
+   {
+    "b": "13,000+",
+    "small": "CONFIRMED EBOLA CASES",
+    "span": "DR Congo, government data, 10 December",
+    "s": "Reuters",
+    "u": "https://thedailyguardian.com/world/update-1-congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response-782647/"
+   },
+   {
+    "b": "~440K",
+    "small": "DISPLACED FROM KORDOFAN",
+    "span": "October 2025 to November 2026",
+    "s": "IOM",
+    "u": "https://en.yenisafak.com/world/nearly-440000-displaced-from-sudans-kordofan-in-13-months-iom-says-3726542"
+   }
+  ],
+  "policy": [
+   {
+    "o": "UNCTAD",
+    "d": "8 Dec 2026",
+    "t": "31 developing countries have joined the Borrowers' Platform.",
+    "u": "https://unctad.org/news/borrowers-platform-new-voice-international-financial-architecture"
+   },
+   {
+    "o": "UNCTAD",
+    "d": "7 Dec 2026",
+    "t": "Debt conference: affordable finance seen as key to keeping development on track.",
+    "u": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference"
+   },
+   {
+    "o": "IPSASB",
+    "d": "7 Dec 2026",
+    "t": "Global search announced for volunteer members to join the IPSASB.",
+    "u": "https://www.ipsasb.org/news-events/2026-12/global-search-volunteer-members-join-ipsasb"
+   },
+   {
+    "o": "IPSASB",
+    "d": "1 Dec 2026",
+    "t": "New guidance published on the value of intangible assets in public service delivery.",
+    "u": "https://www.ipsasb.org/news-events/2026-12/ipsasb-issues-new-guidance-better-reflect-value-intangible-assets-public-service-delivery"
+   },
+   {
+    "o": "WHO",
+    "d": "9 Dec 2026",
+    "t": "Ebola: WHO asks for truces of at least six months to support the response.",
+    "u": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+   },
+   {
+    "o": "UN News",
+    "d": "4 Dec 2026",
+    "t": "FAO seeks nearly $3 billion for 2027 to assist 80 million people.",
+    "u": "https://news.un.org/en/story/2026/12/1168936"
+   }
+  ]
+ }
+}
