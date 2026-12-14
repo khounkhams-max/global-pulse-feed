@@ -1,0 +1,625 @@
+{
+ "id": "2026-12-14",
+ "date": "14 Dec 2026",
+ "headline": "Earthquake in northwest China; Ecuador declares national emergency over floods; Taiz access route reported closed; further storm warning in Gaza",
+ "themes": [
+  "conflict",
+  "hotspot",
+  "aid",
+  "fraud",
+  "disaster",
+  "climate"
+ ],
+ "count": 22,
+ "file": "ed-2026-12-14.json",
+ "brief": [
+  "The humanitarian picture on 14 December includes a new earthquake in northwest China, where at least 39 deaths and 88 injuries were reported in Gansu and Ningxia and search efforts were under way. Ecuador declared a 90-day national emergency over El Niño-related floods, with 63 deaths reported since late August. In Gaza, a further storm is expected while large numbers of displaced people remain in flood-exposed shelter. Access to Taiz city in Yemen was reported cut, thousands of people were reported evacuated from Carrefour in Haiti, and civilian casualties and infrastructure damage continued to be reported in Ukraine.",
+  "Funding gaps remain wide: Somalia's 2026 plan is 36% funded, Sudan's just over 51% and Syria's a reported 34.4%, against a 2027 global appeal of $37 billion (7 Dec). On public finance, recent UNCTAD and WHO figures point to the weight of debt interest in developing-country budgets relative to social spending. Items on South Sudan, food security in Sudan, the West Bank, Myanmar, Syria, Aceh and Uvira carry forward earlier figures with their original dates."
+ ],
+ "bluf": [
+  "China: at least 39 deaths and 88 injuries reported after an earthquake in Gansu on 14 December (AP).",
+  "Ecuador: 90-day national emergency declared; 63 deaths reported since 29 August (13 Dec).",
+  "Gaza: a further storm is expected; more than 950,000 displaced people are in flood-risk areas (OCHA, 12 Dec).",
+  "Yemen: last access route to Taiz city reported closed (Al Jazeera, 12 Dec).",
+  "Ebola: 13,037 confirmed cases and 6,495 deaths in DR Congo as of 9 December (CDC)."
+ ],
+ "consider": [
+  "Follow search and rescue, winter shelter and health needs in the earthquake-affected parts of Gansu and Ningxia.",
+  "Review shelter, drainage and health facility preparedness in Gaza ahead of further rain.",
+  "Monitor humanitarian access to Taiz and Uvira territory and to Carrefour, where needs may be unmet.",
+  "Treat early casualty and displacement figures as provisional, as sources and cut-off times differ.",
+  "Distinguish appeals, pledges and funds received when comparing 2026 coverage with 2027 requirements."
+ ],
+ "watch": [
+  "China: updated casualty, damage and displacement figures from Gansu and Ningxia.",
+  "South Sudan: IPC Famine Review Committee conclusions, expected by 22 December.",
+  "Gaza: rainfall, flood exposure, shelter material entry and health facility supplies.",
+  "Yemen: access to Taiz and arrivals in Djibouti.",
+  "Haiti: displacement and aid access in Carrefour and Léogâne.",
+  "DR Congo: Ebola case trends and humanitarian access in Uvira, Ituri and North Kivu.",
+  "Sudan: new displacement in North Kordofan, Blue Nile and Gedaref."
+ ],
+ "items": [
+  {
+   "label": "China: Gansu earthquake",
+   "tag": "EARTHQUAKE · SEARCH AND RESCUE",
+   "body": "An earthquake struck Huining County, Gansu, at 05:13 local time on 14 December, measured at magnitude 5.8 by state media and 5.4 by USGS. At least 39 deaths (37 in Gansu and 2 in Ningxia) and 88 injuries were reported, with rescuers searching for 41 people.",
+   "src": "ABC News (AP, citing state media and USGS), 13 Dec 2026 US time",
+   "url": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863",
+   "layer": "disaster",
+   "lon": 105.05,
+   "lat": 35.7,
+   "r": 8,
+   "c": "China",
+   "sdg": [
+    3,
+    9,
+    11
+   ]
+  },
+  {
+   "label": "Gaza: winter floods",
+   "tag": "STORMS · SHELTER",
+   "body": "Gaza's Winter Emergency Committee warned on 13 December of a further approaching storm. It reports that the storm of 2 to 9 December affected 49,819 families (about 188,000 people) and damaged 36,422 tents across 1,677 displacement sites, excluding Gaza City and Khan Younis. More than 950,000 displaced people are in areas at risk of flooding, per OCHA (WAFA, 12 Dec).",
+   "src": "Türkiye Today, 13 Dec 2026; WAFA (OCHA), 12 Dec 2026",
+   "url": "https://www.turkiyetoday.com/region/gaza-warns-of-humanitarian-disaster-as-new-winter-storm-approaches-3234388",
+   "layer": "climate",
+   "lon": 34.3,
+   "lat": 31.35,
+   "r": 10,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Gaza: services and health",
+   "tag": "HEALTH · HUMANITARIAN ACCESS",
+   "body": "Health authorities in Gaza reported 13 weather-related deaths over the past month (Anadolu, 8 Dec). Some 12 of 58 malnutrition treatment sites remained closed on 8 December (OCHA, 10 Dec). Amid continued hostilities, medical sources reported that hospitals received 10 fatalities and 29 injured people in the 48 hours to 13 December (WAFA, as cited by Al Jazeera).",
+   "src": "Anadolu, 8 Dec 2026; OCHA, 10 Dec 2026; Al Jazeera (WAFA), 13 Dec 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+   "layer": "conflict",
+   "lon": 34.4,
+   "lat": 31.45,
+   "r": 8,
+   "c": "Palestine",
+   "sdg": [
+    3,
+    6,
+    7,
+    17
+   ]
+  },
+  {
+   "label": "West Bank",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "From 1 to 7 December, OCHA recorded 20 Palestinian-owned structures demolished or destroyed, 10 people displaced, including five children, and more than 90 temporarily displaced in Al Jalazun camp. It also recorded 15 incidents involving settlers that caused casualties or damage, against a 2026 weekly average of 55, and 474 harvest-related incidents since 1 September.",
+   "src": "OCHA, humanitarian situation report of 10 Dec 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+   "layer": "hotspot",
+   "lon": 35.5,
+   "lat": 32.3,
+   "r": 6,
+   "c": "Palestine",
+   "sdg": [
+    6,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: Kordofan",
+   "tag": "DISPLACEMENT · SHELTER",
+   "body": "About 1,100 families (roughly 7,000 people) from South and West Kordofan had reached Um Rawaba in North Kordofan by 11 December, where no formal camps are reported, according to local aid sources (Sudan Tribune, 11 Dec). IOM reports nearly 440,000 people displaced from the Kordofan states since late October 2025, up 15% in one month to the end of November (Radio Tamazuj, 10 Dec).",
+   "src": "Sudan Tribune, 11 Dec 2026; Radio Tamazuj (UN and IOM), 10 Dec 2026",
+   "url": "https://sudantribune.com/article/322258",
+   "layer": "conflict",
+   "lon": 31.2,
+   "lat": 12.9,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    2,
+    3,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Sudan: Blue Nile and Gedaref",
+   "tag": "DISPLACEMENT · FUNDING",
+   "body": "More than 257,000 people have been displaced from Blue Nile since the start of the year, per IOM (UN News, 9 Dec). In neighbouring Gedaref State, IOM reported 360 people displaced from Doka and Hamra in one day and at least 650 since 5 December (13 Dec). The 2026 response plan of nearly $2.9 billion was just over 51% funded, per OCHA (7 Dec).",
+   "src": "UN News, 7 and 9 Dec 2026; Tafs.uz (IOM, Anadolu), 13 Dec 2026",
+   "url": "https://tafs.uz/en/2026/12/13/iom-360-people-fled-two-towns-in-gedaref-state-sudan-in-one-day",
+   "layer": "conflict",
+   "lon": 34.1,
+   "lat": 11.4,
+   "r": 8,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    10,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "Sudan: food security",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "About 19.5 million people face acute hunger, including about 5 million at emergency levels, per WFP as cited by Darfur24 (4 Dec). WFP is seeking a further $520 million to reach 5.4 million people through April 2027. The 2027 Global Humanitarian Overview lists a $3.3 billion requirement for Sudan (7 Dec).",
+   "src": "Darfur24, 4 Dec 2026; Hurriyet Daily News (UN), 7 Dec 2026",
+   "url": "https://darfur24.com/en/2026/12/04/beyond-survival-the-human-cost-of-displacement-in-sudan/",
+   "layer": "conflict",
+   "lon": 25.0,
+   "lat": 13.6,
+   "r": 9,
+   "c": "Sudan",
+   "sdg": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "label": "South Sudan",
+   "tag": "FOOD SECURITY · FAMINE RISK",
+   "body": "An IPC analysis projects that 8.7 million people (58% of those assessed) will face severe food insecurity from April to July 2027, including 111,000 at catastrophe level. Eight areas in five counties face a risk of famine in a reasonable worst-case scenario. Findings for Nyirol County are under independent review, with conclusions expected by 22 December (UN News, 10 Dec).",
+   "src": "UN News (IPC, FAO and WFP), 10 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168980",
+   "layer": "hotspot",
+   "lon": 31.6,
+   "lat": 7.9,
+   "r": 9,
+   "c": "S. Sudan",
+   "sdg": [
+    2,
+    3,
+    6,
+    17
+   ]
+  },
+  {
+   "label": "Somalia",
+   "tag": "DISEASE · FUNDING",
+   "body": "Cases of acute watery diarrhoea and suspected cholera rose more than 60% in three weeks, with 2,514 in one week, and flash floods have displaced more than 15,000 people since early October (WHO, via UN News, 4 Dec). About 5.4 million people are projected to face crisis-level hunger or worse from October to December. The 2026 humanitarian plan is 36% funded.",
+   "src": "UN News (WHO), 4 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168932",
+   "layer": "hotspot",
+   "lon": 45.3,
+   "lat": 3.5,
+   "r": 9,
+   "c": "Somalia",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Yemen",
+   "tag": "HUMANITARIAN ACCESS · FOOD SECURITY",
+   "body": "The last access route to Taiz city was reported closed, according to government officials (Al Jazeera, 12 Dec), and hundreds of trucks with food and commercial goods were reported held for days at a checkpoint in the south of the governorate (13 Dec). OCHA reports that nearly 250,000 people have lost access to essential healthcare. Djibouti received nearly 4,600 refugees from Yemen in the first week of December (UNHCR, via UN News, 10 Dec).",
+   "src": "Al Jazeera, 12 and 13 Dec 2026; UN News, 10 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city",
+   "layer": "conflict",
+   "lon": 44.0,
+   "lat": 13.6,
+   "r": 9,
+   "c": "Yemen",
+   "sdg": [
+    1,
+    2,
+    3,
+    11
+   ]
+  },
+  {
+   "label": "Ukraine",
+   "tag": "CIVILIAN PROTECTION · POWER",
+   "body": "The death toll from the 11 December strike on a city bus in Zaporizhzhia was reported at 27, with more than 50 people injured in bus strikes. Critical infrastructure was damaged in six regions overnight into 13 December, and a strike on a shopping centre in Chernihiv caused 1 death and 35 injuries. Ukrainian authorities reported nearly 1,740 attack drones and more than 80 missiles launched at the country in the week to 13 December.",
+   "src": "h.ua, 13 Dec 2026",
+   "url": "https://en.h.ua/2026/12/13/russia-mass-drone-missile-attacks-ukraine-week-december-13",
+   "layer": "conflict",
+   "lon": 35.1,
+   "lat": 47.8,
+   "r": 9,
+   "c": "Ukraine",
+   "sdg": [
+    3,
+    7,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "DR Congo Ebola",
+   "tag": "PUBLIC HEALTH EMERGENCY",
+   "body": "The Democratic Republic of the Congo had 13,037 confirmed cases and 6,495 confirmed deaths as of 9 December; including other countries, the totals were 13,068 and 6,499 (CDC, updated 11 Dec). Hostilities have forced at least 10 health centres to close or relocate (UN News, 11 Dec). WHO has asked for a truce of at least six months to support the response.",
+   "src": "CDC, 11 Dec 2026; UN News, 11 Dec 2026; WHO, 9 Dec 2026",
+   "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+   "layer": "hotspot",
+   "lon": 29.2,
+   "lat": 0.5,
+   "r": 9,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    3,
+    6,
+    16,
+    17
+   ]
+  },
+  {
+   "label": "DR Congo: Uvira displacement",
+   "tag": "DISPLACEMENT · HUMANITARIAN ACCESS",
+   "body": "At least 156,000 people have reportedly been displaced in Uvira territory, South Kivu, since 20 November and had not received aid as of 10 December, per OCHA. About 450,000 people are affected by displacement and return in Kalehe and Kabare territories (teleSUR, 11 Dec).",
+   "src": "UN News (OCHA), 11 Dec 2026; teleSUR English (OCHA), 11 Dec 2026",
+   "url": "https://news.un.org/en/story/2026/12/1168991",
+   "layer": "conflict",
+   "lon": 29.1,
+   "lat": -3.4,
+   "r": 8,
+   "c": "Dem. Rep. Congo",
+   "sdg": [
+    2,
+    3,
+    10,
+    16
+   ]
+  },
+  {
+   "label": "Haiti",
+   "tag": "DISPLACEMENT · PROTECTION",
+   "body": "Thousands of residents were reported evacuated by boat from Carrefour, a city of about 500,000 near Port-au-Prince, with no official count available (Al Jazeera, 13 Dec). IOM reports more than 2,800 people displaced in the area between 1 and 9 December, and OCHA describes the response as largely insufficient. About 1.5 million people were internally displaced nationally (IOM, 1 Dec).",
+   "src": "Al Jazeera (AP, Reuters), 13 Dec 2026; Al Jazeera, 11 Dec 2026; UN News, 1 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs",
+   "layer": "conflict",
+   "lon": -72.3,
+   "lat": 18.55,
+   "r": 8,
+   "c": "Haiti",
+   "sdg": [
+    1,
+    10,
+    11,
+    16
+   ]
+  },
+  {
+   "label": "Afghanistan",
+   "tag": "FOOD SECURITY · WINTER",
+   "body": "About 3.8 million people need urgent winter assistance, per UNHCR, which is seeking $50 million for a winter campaign covering nine million people in Afghanistan, Lebanon, Syria and Ukraine (Pajhwok, 12 Dec). Some 19.2 million people are projected to face acute food insecurity this winter, and less than 35% of the $1.71 billion 2026 requirement has been secured, per OCHA figures (10 Dec).",
+   "src": "Pajhwok (UNHCR), 12 Dec 2026; News Central Asia (OCHA figures), 10 Dec 2026",
+   "url": "https://pajhwok.com/2026/12/12/unhcr-3-8m-afghans-need-urgent-winter-assistance/",
+   "layer": "hotspot",
+   "lon": 66.0,
+   "lat": 34.0,
+   "r": 8,
+   "c": "Afghanistan",
+   "sdg": [
+    1,
+    2,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "Myanmar",
+   "tag": "RETURNS · APPEAL",
+   "body": "Some 1,450 Myanmar nationals arrived in Yangon from Malaysia on 12 December; UNHCR and rights groups have raised protection concerns about such returns (Al Jazeera and AP, 12 Dec). The United Nations and partners seek $2 billion to assist 11.1 million people in Myanmar in 2027; over 4 million people are internally displaced (UN News, 9 Dec).",
+   "src": "Al Jazeera (AP), 12 Dec 2026; UN News, 9 Dec 2026",
+   "url": "https://www.aljazeera.com/news/2026/12/12/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon",
+   "layer": "hotspot",
+   "lon": 96.0,
+   "lat": 21.0,
+   "r": 8,
+   "c": "Myanmar",
+   "sdg": [
+    1,
+    2,
+    3,
+    17
+   ]
+  },
+  {
+   "label": "Syria",
+   "tag": "HUMANITARIAN NEEDS · FUNDING",
+   "body": "More than 15.6 million people, including over seven million children, need assistance and more than five million remain internally displaced, the UN Security Council was briefed (The Nation, 13 Dec). Aid partners reached about 2.5 million people a month this year, and nearly 4 million people have returned since December 2024. The 2026 plan was reported 34.4% funded (Anadolu, 12 Dec).",
+   "src": "The Nation (UN briefing), 13 Dec 2026; Tafs.uz (Anadolu), 12 Dec 2026",
+   "url": "https://www.nation.com.pk/13-Dec-2026/un-warns15-6-million-people-syria-need-humanitarian-assistance",
+   "layer": "aid",
+   "lon": 37.5,
+   "lat": 35.0,
+   "r": 7,
+   "c": "Syria",
+   "sdg": [
+    1,
+    3,
+    11,
+    17
+   ]
+  },
+  {
+   "label": "Ecuador: El Niño floods",
+   "tag": "EL NIÑO · NATIONAL EMERGENCY",
+   "body": "Ecuador declared a 90-day national emergency on 13 December, enabling expedited contracting and contingency financing. The risk management authority reports 63 deaths since 29 August, with 123,434 people suffering serious losses, a further 111,404 affected and 82 injured. Some 1,785 people were in 27 temporary shelters.",
+   "src": "El Universo (risk management authority) and El Diario, 13 Dec 2026",
+   "url": "https://www.eluniverso.com/comunidad/ecuador/fenomeno-de-el-nino-cifra-de-fallecidos-sube-a-63-y-guayas-registra-59712-afectados-y-damnificados-nota/",
+   "layer": "disaster",
+   "lon": -79.9,
+   "lat": -1.5,
+   "r": 8,
+   "c": "Ecuador",
+   "sdg": [
+    2,
+    3,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Indonesia: Aceh floods",
+   "tag": "FLOODS · LANDSLIDES",
+   "body": "Rain since 5 December has caused floods and landslides in six regencies of Aceh. In Bener Meriah, about 28,460 people were reported affected, with 305 homes damaged, 27 bridges destroyed and no deaths reported; Bener Meriah and Central Aceh declared 14-day emergency periods.",
+   "src": "The Jakarta Post, 11 Dec 2026",
+   "url": "https://www.thejakartapost.com/indonesia/2026/12/11/extreme-weather-triggers-floods-landslides-across-six-regencies-in-aceh",
+   "layer": "disaster",
+   "lon": 96.85,
+   "lat": 4.75,
+   "r": 6,
+   "c": "Indonesia",
+   "sdg": [
+    9,
+    11,
+    13
+   ]
+  },
+  {
+   "label": "Global Humanitarian Overview 2027",
+   "tag": "HUMANITARIAN FINANCE · APPEAL",
+   "body": "The United Nations launched on 7 December a 2027 appeal of $37 billion to assist 148 million people in the greatest need, out of about 234 million estimated to need assistance, an increase of about $4 billion on the previous year. The largest requirements are for the occupied Palestinian territory ($4.6 billion), Sudan ($3.3 billion), Syria ($2.9 billion) and Ukraine ($2.7 billion). The 2026 appeal is reported 45% funded; the UN humanitarian agency states that tens of millions of people will remain without assistance, and reports about 1,800 health facilities closed in the first half of 2026 and at least 117 aid worker deaths in the first eleven months.",
+   "src": "Hurriyet Daily News (UN statement), 7 Dec 2026",
+   "url": "https://www.hurriyetdailynews.com/un-appeals-for-37-bln-for-humanitarian-aid-in-2027-230245",
+   "layer": "aid",
+   "lon": 6.14,
+   "lat": 46.2,
+   "r": 9,
+   "c": "Switzerland",
+   "sdg": [
+    1,
+    2,
+    17
+   ]
+  },
+  {
+   "label": "Developing-country debt",
+   "tag": "PUBLIC FINANCE · DEBT AND HEALTH",
+   "body": "UNCTAD reported that government interest payments in developing countries rose 102% between 2014 and 2024 while revenues grew 39% (7 Dec). WHO figures show that low-income country governments spent on average 9% of their budgets on debt interest and 6% on health in 2024 (UN News, 11 Dec).",
+   "src": "UNCTAD, 7 Dec 2026; UN News (WHO), 11 Dec 2026",
+   "url": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference",
+   "layer": "fraud",
+   "lon": 6.14,
+   "lat": 46.23,
+   "r": 6,
+   "c": "Switzerland",
+   "sdg": [
+    8,
+    10,
+    17
+   ]
+  },
+  {
+   "label": "IPSASB updates",
+   "tag": "GOVERNANCE / IPSAS",
+   "body": "IPSASB announced a global search for volunteer members on 7 December and published guidance on the value of intangible assets on 1 December. On 18 November it issued non-mandatory guidance linking IPSAS-based accounting data with the Government Finance Statistics Manual 2014.",
+   "src": "IPSASB, 18 Nov to 7 Dec 2026",
+   "url": "https://www.ipsasb.org/news-events/2026-12/global-search-volunteer-members-join-ipsasb",
+   "layer": "fraud",
+   "lon": -79.4,
+   "lat": 43.7,
+   "r": 5,
+   "c": "Canada",
+   "sdg": [
+    16,
+    17
+   ]
+  }
+ ],
+ "panels": {
+  "intel": [
+   {
+    "o": "ABC News (AP)",
+    "d": "13 Dec 2026",
+    "t": "China: at least 39 deaths and 88 injuries reported after an earthquake in Gansu.",
+    "tag": "disaster",
+    "tl": "China",
+    "u": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863"
+   },
+   {
+    "o": "El Diario",
+    "d": "13 Dec 2026",
+    "t": "Ecuador: 90-day national emergency declared over El Niño rains.",
+    "tag": "disaster",
+    "tl": "Ecuador",
+    "u": "https://www.eldiario.ec/ecuador/ecuador-declara-emergencia-nacional-por-90-dias-ante-los-severos-impactos-de-las-lluvias-por-el-nino-13122026"
+   },
+   {
+    "o": "Türkiye Today",
+    "d": "13 Dec 2026",
+    "t": "Gaza: emergency committee warns of a further approaching storm.",
+    "tag": "climate",
+    "tl": "Gaza",
+    "u": "https://www.turkiyetoday.com/region/gaza-warns-of-humanitarian-disaster-as-new-winter-storm-approaches-3234388"
+   },
+   {
+    "o": "Al Jazeera",
+    "d": "13 Dec 2026",
+    "t": "Haiti: thousands reported evacuated from Carrefour by sea.",
+    "tag": "conflict",
+    "tl": "Haiti",
+    "u": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+   },
+   {
+    "o": "Al Jazeera",
+    "d": "12 Dec 2026",
+    "t": "Yemen: communications and access to Taiz city reported cut.",
+    "tag": "conflict",
+    "tl": "Yemen",
+    "u": "https://www.aljazeera.com/news/2026/12/12/houthis-cut-taiz-communications-whats-happening-in-yemens-besieged-city"
+   }
+  ],
+  "geo": [
+   {
+    "outlet": "Tafs.uz (IOM)",
+    "date": "13 Dec 2026",
+    "text": "Sudan: 360 people displaced from two towns in Gedaref State in one day.",
+    "url": "https://tafs.uz/en/2026/12/13/iom-360-people-fled-two-towns-in-gedaref-state-sudan-in-one-day"
+   },
+   {
+    "outlet": "h.ua",
+    "date": "13 Dec 2026",
+    "text": "Ukraine: critical infrastructure damaged in six regions overnight.",
+    "url": "https://en.h.ua/2026/12/13/russia-mass-drone-missile-attacks-ukraine-week-december-13"
+   },
+   {
+    "outlet": "The Nation (UN)",
+    "date": "13 Dec 2026",
+    "text": "Syria: more than 15.6 million people need humanitarian assistance.",
+    "url": "https://www.nation.com.pk/13-Dec-2026/un-warns15-6-million-people-syria-need-humanitarian-assistance"
+   }
+  ],
+  "finance": [
+   {
+    "outlet": "Pajhwok (UNHCR)",
+    "date": "12 Dec 2026",
+    "text": "Winter campaign: $50 million sought for Afghanistan, Lebanon, Syria and Ukraine.",
+    "url": "https://pajhwok.com/2026/12/12/unhcr-3-8m-afghans-need-urgent-winter-assistance/"
+   },
+   {
+    "outlet": "Tafs.uz (Anadolu)",
+    "date": "12 Dec 2026",
+    "text": "Syria: 2026 humanitarian plan reported 34.4% funded.",
+    "url": "https://tafs.uz/en/2026/12/12/un-over-15-6-million-people-in-syria-need-humanitarian-aid"
+   },
+   {
+    "outlet": "UN News (WHO)",
+    "date": "4 Dec 2026",
+    "text": "Somalia: 2026 humanitarian plan 36% funded.",
+    "url": "https://news.un.org/en/story/2026/12/1168932"
+   }
+  ],
+  "disasters": [
+   {
+    "i": "🌏",
+    "n": "Gansu, China",
+    "d": "14 Dec",
+    "b": "EARTHQUAKE",
+    "t": "At least 39 deaths and 88 injuries reported; magnitude 5.4 (USGS).",
+    "s": "ABC News (AP)",
+    "u": "https://abcnews.com/International/wireStory/strong-earthquake-northwest-china-kills-39-138894863"
+   },
+   {
+    "i": "🌊",
+    "n": "Ecuador",
+    "d": "13 Dec",
+    "b": "FLOODS",
+    "t": "National emergency declared; 63 deaths reported since late August.",
+    "s": "El Universo",
+    "u": "https://www.eluniverso.com/comunidad/ecuador/fenomeno-de-el-nino-cifra-de-fallecidos-sube-a-63-y-guayas-registra-59712-afectados-y-damnificados-nota/"
+   },
+   {
+    "i": "🌧️",
+    "n": "Gaza storms",
+    "d": "13 Dec",
+    "b": "STORMS",
+    "t": "Further storm expected; 36,422 tents damaged in the 2 to 9 December storm, partial coverage.",
+    "s": "Türkiye Today",
+    "u": "https://www.turkiyetoday.com/region/gaza-warns-of-humanitarian-disaster-as-new-winter-storm-approaches-3234388"
+   },
+   {
+    "i": "🌊",
+    "n": "Aceh, Indonesia",
+    "d": "11 Dec",
+    "b": "FLOODS",
+    "t": "About 28,460 people reported affected in Bener Meriah.",
+    "s": "The Jakarta Post",
+    "u": "https://www.thejakartapost.com/indonesia/2026/12/11/extreme-weather-triggers-floods-landslides-across-six-regencies-in-aceh"
+   },
+   {
+    "i": "🦠",
+    "n": "Ebola, DR Congo",
+    "d": "9 Dec",
+    "b": "OUTBREAK",
+    "t": "13,037 confirmed cases reported.",
+    "s": "CDC",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   }
+  ],
+  "stats": [
+   {
+    "b": "950K+",
+    "small": "GAZA FLOOD EXPOSURE",
+    "span": "Displaced people in areas at risk of flooding, per OCHA, 12 December",
+    "s": "WAFA",
+    "u": "https://english.wafa.ps/Pages/Details/177767"
+   },
+   {
+    "b": "13,037",
+    "small": "CONFIRMED EBOLA CASES",
+    "span": "DR Congo, as of 9 December",
+    "s": "CDC",
+    "u": "https://www.cdc.gov/ebola/situation-summary/index.html"
+   },
+   {
+    "b": "$37B",
+    "small": "2027 GLOBAL APPEAL",
+    "span": "To assist 148 million people, launched 7 December",
+    "s": "Hurriyet Daily News",
+    "u": "https://www.hurriyetdailynews.com/un-appeals-for-37-bln-for-humanitarian-aid-in-2027-230245"
+   }
+  ],
+  "policy": [
+   {
+    "o": "UN News",
+    "d": "11 Dec 2026",
+    "t": "WHO: low-income countries spent more of government budgets on debt interest (9%) than on health (6%) in 2024.",
+    "u": "https://news.un.org/en/story/2026/12/1168993"
+   },
+   {
+    "o": "UNCTAD",
+    "d": "8 Dec 2026",
+    "t": "31 developing countries have joined the Borrowers' Platform.",
+    "u": "https://unctad.org/news/borrowers-platform-new-voice-international-financial-architecture"
+   },
+   {
+    "o": "UNCTAD",
+    "d": "7 Dec 2026",
+    "t": "Debt conference: affordable finance seen as key to keeping development on track.",
+    "u": "https://unctad.org/news/affordable-finance-key-keeping-development-track-says-un-debt-conference"
+   },
+   {
+    "o": "IPSASB",
+    "d": "7 Dec 2026",
+    "t": "Global search announced for volunteer members to join the IPSASB.",
+    "u": "https://www.ipsasb.org/news-events/2026-12/global-search-volunteer-members-join-ipsasb"
+   },
+   {
+    "o": "IPSASB",
+    "d": "1 Dec 2026",
+    "t": "New guidance published on the value of intangible assets in public service delivery.",
+    "u": "https://www.ipsasb.org/news-events/2026-12/ipsasb-issues-new-guidance-better-reflect-value-intangible-assets-public-service-delivery"
+   },
+   {
+    "o": "IPSASB",
+    "d": "18 Nov 2026",
+    "t": "Guidance issued linking IPSAS data with government finance statistics.",
+    "u": "https://www.ipsasb.org/news-events/2026-11/ipsasb-issues-new-guidance-help-governments-make-better-use-financial-data"
+   }
+  ]
+ }
+}
