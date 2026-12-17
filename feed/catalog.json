@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16T04:47:27Z",
+ "updated": "2026-12-17T04:42:39Z",
  "editions": [
+  {
+   "id": "2026-12-17",
+   "date": "17 Dec 2026",
+   "headline": "Haiti displacement passes 30,000; Gaza flood risk persists; strikes on Kharkiv; Ecuador coastal flooding; Somalia funding decline",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-17.json"
+  },
   {
    "id": "2026-12-16",
    "date": "16 Dec 2026",
