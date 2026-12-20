@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-17T04:42:39Z",
+ "updated": "2026-12-20T04:44:54Z",
  "editions": [
+  {
+   "id": "2026-12-20",
+   "date": "20 Dec 2026",
+   "headline": "Ebola confirmed cases pass 13,300; Taiz access warning; South Sudan 2027 appeal; Haiti displacement continues",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 21,
+   "file": "ed-2026-12-20.json"
+  },
   {
    "id": "2026-12-17",
    "date": "17 Dec 2026",
