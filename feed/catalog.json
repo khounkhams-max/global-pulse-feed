@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-24T04:45:19Z",
+ "updated": "2026-12-25T04:39:29Z",
  "editions": [
+  {
+   "id": "2026-12-25",
+   "date": "25 Dec 2026",
+   "headline": "Ebola cases reach 13,759 in DR Congo; Blue Nile displacement surges in Sudan; 234 million people projected in need in 2027; Zaporizhzhia and Yemen access concerns",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-25.json"
+  },
   {
    "id": "2026-12-24",
    "date": "24 Dec 2026",
