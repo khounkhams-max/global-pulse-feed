@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-29T04:40:44Z",
+ "updated": "2026-12-30T04:45:34Z",
  "editions": [
+  {
+   "id": "2026-12-30",
+   "date": "30 Dec 2026",
+   "headline": "Gedaref, Sudan: cumulative displacement rises and Gallabat crossing reported closed; catastrophic bushfire risk in southern Australia; Gaza storm and hospital fuel shortages; Ecuador flood tally at 108 deaths",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2026-12-30.json"
+  },
   {
    "id": "2026-12-29",
    "date": "29 Dec 2026",
