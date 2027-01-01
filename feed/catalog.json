@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-31T04:43:29Z",
+ "updated": "2027-01-01T04:41:07Z",
  "editions": [
+  {
+   "id": "2027-01-01",
+   "date": "1 Jan 2027",
+   "headline": "Gedaref, Sudan: further displacement reported; Ebola in DR Congo passes 14,000 cases; Niassa, Mozambique: displacement recorded; Gaza flooding affects over 3,100 people; 2027 appeals seek $37 billion",
+   "themes": [
+    "conflict",
+    "hotspot",
+    "aid",
+    "fraud",
+    "disaster",
+    "climate"
+   ],
+   "count": 22,
+   "file": "ed-2027-01-01.json"
+  },
   {
    "id": "2026-12-31",
    "date": "31 Dec 2026",
